@@ -565,7 +565,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"506",
+        "route":"506-1",
         "bound":"O",
         "stopSeq":"1",
         "stop":"506-U045",
@@ -577,7 +577,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"506",
+        "route":"506-1",
         "bound":"O",
         "stopSeq":"2",
         "stop":"506-U050",
@@ -589,7 +589,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"506",
+        "route":"506-1",
         "bound":"O",
         "stopSeq":"3",
         "stop":"506-U060",
@@ -601,7 +601,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"506",
+        "route":"506-1",
         "bound":"O",
         "stopSeq":"4",
         "stop":"506-U070",
@@ -613,7 +613,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"506",
+        "route":"506-1",
         "bound":"O",
         "stopSeq":"5",
         "stop":"506-U075",
@@ -679,8 +679,8 @@
         "stop":"K51-U050",
         "lat":"22.410247",
         "long":"113.978583",
-        "name_tc":"港鐵兆康站 (南) (輕鐵兆康站)",
-        "name_en":"MTR Siu Hong Station (South) (LR Siu Hong Stop)",
+        "name_tc":"港鐵兆康站 (南)",
+        "name_en":"MTR Siu Hong Station (South)",
         "referenceId":"K51"
     },
     {
@@ -715,8 +715,8 @@
         "stop":"K51-U080",
         "lat":"22.39494",
         "long":"113.9746",
-        "name_tc":"德政圍 (港鐵屯門站)",
-        "name_en":"Tak Ching Court (MTR Tuen Mun Station)",
+        "name_tc":"德政圍",
+        "name_en":"Tak Ching Court",
         "referenceId":"K51"
     },
     {
@@ -727,8 +727,8 @@
         "stop":"K51-U090",
         "lat":"22.39153",
         "long":"113.9755",
-        "name_tc":"屯門市中心 (輕鐵市中心站)",
-        "name_en":"Tuen Mun Town Centre (LR Town Centre Stop)",
+        "name_tc":"屯門市中心",
+        "name_en":"Tuen Mun Town Centre",
         "referenceId":"K51"
     },
     {
@@ -1183,8 +1183,8 @@
         "stop":"K51-D210",
         "lat":"22.395021",
         "long":"113.974444",
-        "name_tc":"港鐵屯門站 (輕鐵屯門站)",
-        "name_en":"MTR Tuen Mun Station (LR Tuen Mun Stop)",
+        "name_tc":"港鐵屯門站",
+        "name_en":"MTR Tuen Mun Station",
         "referenceId":"K51"
     },
     {
@@ -1231,8 +1231,8 @@
         "stop":"K51-D250",
         "lat":"22.410378",
         "long":"113.978607",
-        "name_tc":"港鐵兆康站 (南) (輕鐵兆康站)",
-        "name_en":"MTR Siu Hong Station (South) (LR Siu Hong Stop)",
+        "name_tc":"港鐵兆康站 (南)",
+        "name_en":"MTR Siu Hong Station (South)",
         "referenceId":"K51"
     },
     {
@@ -1339,8 +1339,8 @@
         "stop":"K51A-U050",
         "lat":"22.410247",
         "long":"113.978583",
-        "name_tc":"港鐵兆康站 (南) (輕鐵兆康站)",
-        "name_en":"MTR Siu Hong Station (South) (LR Siu Hong Stop)",
+        "name_tc":"港鐵兆康站 (南)",
+        "name_en":"MTR Siu Hong Station (South)",
         "referenceId":"K51A"
     },
     {
@@ -1375,8 +1375,8 @@
         "stop":"K51A-U080",
         "lat":"22.39494",
         "long":"113.9746",
-        "name_tc":"德政圍 (港鐵屯門站)",
-        "name_en":"Tak Ching Court (MTR Tuen Mun Station)",
+        "name_tc":"德政圍",
+        "name_en":"Tak Ching Court",
         "referenceId":"K51A"
     },
     {
@@ -1387,8 +1387,8 @@
         "stop":"K51A-U090",
         "lat":"22.39153",
         "long":"113.9755",
-        "name_tc":"屯門市中心 (輕鐵市中心站)",
-        "name_en":"Tuen Mun Town Centre (LR Town Centre Stop)",
+        "name_tc":"屯門市中心",
+        "name_en":"Tuen Mun Town Centre",
         "referenceId":"K51A"
     },
     {
@@ -1543,8 +1543,8 @@
         "stop":"K51A-U220",
         "lat":"22.372023",
         "long":"114.003593",
-        "name_tc":"掃管笏 (鄭任安夫人千禧小學)",
-        "name_en":"So Kwun Wat (Mrs. Cheng Yam On Millennium School)",
+        "name_tc":"掃管笏",
+        "name_en":"So Kwun Wat",
         "referenceId":"K51A"
     },
     {
@@ -1603,8 +1603,8 @@
         "stop":"K51A-D020",
         "lat":"22.372023",
         "long":"114.003593",
-        "name_tc":"掃管笏 (鄭任安夫人千禧小學)",
-        "name_en":"So Kwun Wat (Mrs. Cheng Yam On Millennium School)",
+        "name_tc":"掃管笏",
+        "name_en":"So Kwun Wat",
         "referenceId":"K51A"
     },
     {
@@ -1795,8 +1795,8 @@
         "stop":"K51A-D190",
         "lat":"22.395021",
         "long":"113.974444",
-        "name_tc":"港鐵屯門站 (輕鐵屯門站)",
-        "name_en":"MTR Tuen Mun Station (LR Tuen Mun Stop)",
+        "name_tc":"港鐵屯門站",
+        "name_en":"MTR Tuen Mun Station",
         "referenceId":"K51A"
     },
     {
@@ -1843,8 +1843,8 @@
         "stop":"K51A-D230",
         "lat":"22.410378",
         "long":"113.978607",
-        "name_tc":"港鐵兆康站 (南) (輕鐵兆康站)",
-        "name_en":"MTR Siu Hong Station (South) (LR Siu Hong Stop)",
+        "name_tc":"港鐵兆康站 (南)",
+        "name_en":"MTR Siu Hong Station (South)",
         "referenceId":"K51A"
     },
     {
@@ -1897,7 +1897,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K51",
+        "route":"K51-1",
         "bound":"O",
         "stopSeq":"1",
         "stop":"K51-U010",
@@ -1909,7 +1909,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K51",
+        "route":"K51-1",
         "bound":"O",
         "stopSeq":"2",
         "stop":"K51-U020",
@@ -1921,7 +1921,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K51",
+        "route":"K51-1",
         "bound":"O",
         "stopSeq":"3",
         "stop":"K51-U030",
@@ -1933,7 +1933,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K51",
+        "route":"K51-1",
         "bound":"O",
         "stopSeq":"4",
         "stop":"K51-U040",
@@ -1945,7 +1945,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K51",
+        "route":"K51-1",
         "bound":"O",
         "stopSeq":"5",
         "stop":"K51-U050",
@@ -1957,7 +1957,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K51",
+        "route":"K51-2",
         "bound":"O",
         "stopSeq":"1",
         "stop":"K51-D250",
@@ -1969,7 +1969,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K51",
+        "route":"K51-2",
         "bound":"O",
         "stopSeq":"2",
         "stop":"K51-D260",
@@ -1981,7 +1981,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K51",
+        "route":"K51-2",
         "bound":"O",
         "stopSeq":"3",
         "stop":"K51-D270",
@@ -1993,7 +1993,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K51",
+        "route":"K51-2",
         "bound":"O",
         "stopSeq":"4",
         "stop":"K51-D280",
@@ -2005,7 +2005,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K51",
+        "route":"K51-2",
         "bound":"O",
         "stopSeq":"5",
         "stop":"K51-D290",
@@ -2167,8 +2167,8 @@
         "stop":"K52-nU140",
         "lat":"22.393937",
         "long":"113.973896",
-        "name_tc":"輕鐵屯門站 (港鐵屯門站)",
-        "name_en":"LR Tuen Mun Stop (MTR Tuen Mun Station)",
+        "name_tc":"輕鐵屯門站",
+        "name_en":"LR Tuen Mun Stop",
         "referenceId":"K52"
     },
     {
@@ -2737,7 +2737,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K52",
+        "route":"K52-1",
         "bound":"O",
         "stopSeq":"1",
         "stop":"K52-nU140",
@@ -2749,7 +2749,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K52",
+        "route":"K52-1",
         "bound":"O",
         "stopSeq":"2",
         "stop":"K52-nU150",
@@ -2761,7 +2761,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K52",
+        "route":"K52-1",
         "bound":"O",
         "stopSeq":"3",
         "stop":"K52-nU160",
@@ -2773,7 +2773,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K52",
+        "route":"K52-1",
         "bound":"O",
         "stopSeq":"4",
         "stop":"K52-nU170",
@@ -2785,7 +2785,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K52",
+        "route":"K52-1",
         "bound":"O",
         "stopSeq":"5",
         "stop":"K52-nU180",
@@ -2797,7 +2797,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K52",
+        "route":"K52-1",
         "bound":"O",
         "stopSeq":"6",
         "stop":"K52-nU190",
@@ -2809,7 +2809,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K52",
+        "route":"K52-1",
         "bound":"O",
         "stopSeq":"7",
         "stop":"K52-nU200",
@@ -2821,7 +2821,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K52",
+        "route":"K52-1",
         "bound":"O",
         "stopSeq":"8",
         "stop":"K52-nU210",
@@ -2833,7 +2833,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K52",
+        "route":"K52-1",
         "bound":"O",
         "stopSeq":"9",
         "stop":"K52-nU220",
@@ -2845,7 +2845,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K52",
+        "route":"K52-1",
         "bound":"O",
         "stopSeq":"10",
         "stop":"K52-nU230",
@@ -2857,7 +2857,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K52",
+        "route":"K52-1",
         "bound":"O",
         "stopSeq":"11",
         "stop":"K52-nU240",
@@ -2869,7 +2869,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K52",
+        "route":"K52-1",
         "bound":"O",
         "stopSeq":"12",
         "stop":"K52-nU250",
@@ -2881,7 +2881,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K52",
+        "route":"K52-1",
         "bound":"O",
         "stopSeq":"13",
         "stop":"K52-nU260",
@@ -2893,7 +2893,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K52",
+        "route":"K52-1",
         "bound":"O",
         "stopSeq":"14",
         "stop":"K52-nU270",
@@ -2905,7 +2905,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K52",
+        "route":"K52-1",
         "bound":"O",
         "stopSeq":"15",
         "stop":"K52-nU280",
@@ -2917,7 +2917,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K52",
+        "route":"K52-1",
         "bound":"O",
         "stopSeq":"16",
         "stop":"K52-nU290",
@@ -2929,7 +2929,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K52",
+        "route":"K52-1",
         "bound":"O",
         "stopSeq":"17",
         "stop":"K52-nU300",
@@ -2941,7 +2941,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K52",
+        "route":"K52-1",
         "bound":"O",
         "stopSeq":"18",
         "stop":"K52-nU310",
@@ -3259,8 +3259,8 @@
         "stop":"K52A-U010",
         "lat":"22.394225",
         "long":"113.973358",
-        "name_tc":"屯門站 (輕鐵屯門站)",
-        "name_en":"Tuen Mun Station (LR Tuen Mun Stop)",
+        "name_tc":"屯門站",
+        "name_en":"Tuen Mun Station",
         "referenceId":"K52A"
     },
     {
@@ -3271,8 +3271,8 @@
         "stop":"K52A-U015",
         "lat":"22.393937",
         "long":"113.973896",
-        "name_tc":"輕鐵屯門站 (請留意服務時間)*",
-        "name_en":"LR Tuen Mun Stop (Please refer to Service Time)*",
+        "name_tc":"輕鐵屯門站",
+        "name_en":"LR Tuen Mun Stop",
         "referenceId":"K52A"
     },
     {
@@ -3475,8 +3475,8 @@
         "stop":"K52A-U180",
         "lat":"22.420002",
         "long":"113.919644",
-        "name_tc":"曾咀 (曾咀靈灰安置所)",
-        "name_en":"Tsang Tsui (Tsang Tsui Columbarium)",
+        "name_tc":"曾咀",
+        "name_en":"Tsang Tsui",
         "referenceId":"K52A"
     },
     {
@@ -3487,8 +3487,8 @@
         "stop":"K52A-D010",
         "lat":"22.420002",
         "long":"113.919644",
-        "name_tc":"曾咀 (曾咀靈灰安置所)",
-        "name_en":"Tsang Tsui (Tsang Tsui Columbarium)",
+        "name_tc":"曾咀",
+        "name_en":"Tsang Tsui",
         "referenceId":"K52A"
     },
     {
@@ -3703,8 +3703,8 @@
         "stop":"K52A-D190",
         "lat":"22.394225",
         "long":"113.973358",
-        "name_tc":"屯門站 (輕鐵屯門站)",
-        "name_en":"Tuen Mun Station (LR Tuen Mun Stop)",
+        "name_tc":"屯門站",
+        "name_en":"Tuen Mun Station",
         "referenceId":"K52A"
     },
     {
@@ -3715,8 +3715,8 @@
         "stop":"K53-U010",
         "lat":"22.394225",
         "long":"113.973358",
-        "name_tc":"屯門站 (輕鐵屯門站)",
-        "name_en":"Tuen Mun Station (LR Tuen Mun Stop)",
+        "name_tc":"屯門站",
+        "name_en":"Tuen Mun Station",
         "referenceId":"K53"
     },
     {
@@ -3883,8 +3883,8 @@
         "stop":"K53-D010",
         "lat":"22.372023",
         "long":"114.003593",
-        "name_tc":"掃管笏 (鄭任安夫人千禧小學)",
-        "name_en":"So Kwun Wat (Mrs. Cheng Yam On Millennium School)",
+        "name_tc":"掃管笏",
+        "name_en":"So Kwun Wat",
         "referenceId":"K53"
     },
     {
@@ -4015,8 +4015,8 @@
         "stop":"K53-D110",
         "lat":"22.382079",
         "long":"113.977158",
-        "name_tc":"恆福花園 (輕鐵三聖站)",
-        "name_en":"Hanford Garden (LR Sam Shing Stop)",
+        "name_tc":"恆福花園",
+        "name_en":"Hanford Garden",
         "referenceId":"K53"
     },
     {
@@ -4087,8 +4087,8 @@
         "stop":"K53-U011",
         "lat":"22.394225",
         "long":"113.973358",
-        "name_tc":"屯門站 (輕鐵屯門站)",
-        "name_en":"Tuen Mun Station (LR Tuen Mun Stop)",
+        "name_tc":"屯門站",
+        "name_en":"Tuen Mun Station",
         "referenceId":"K53"
     },
     {
@@ -4195,8 +4195,8 @@
         "stop":"K54-U050",
         "lat":"22.4134",
         "long":"113.97902",
-        "name_tc":"港鐵兆康站 (北) (輕鐵兆康站)",
-        "name_en":"MTR Siu Hong Station (North) (LR Siu Hong Stop)",
+        "name_tc":"港鐵兆康站 (北)",
+        "name_en":"MTR Siu Hong Station (North)",
         "referenceId":"K54"
     },
     {
@@ -4255,8 +4255,8 @@
         "stop":"K54-D030",
         "lat":"22.41357",
         "long":"113.9791",
-        "name_tc":"港鐵兆康站 (北) (輕鐵兆康站)",
-        "name_en":"MTR Siu Hong Station (North) (LR Siu Hong Stop)",
+        "name_tc":"港鐵兆康站 (北)",
+        "name_en":"MTR Siu Hong Station (North)",
         "referenceId":"K54"
     },
     {
@@ -4363,8 +4363,8 @@
         "stop":"K54A-U050",
         "lat":"22.4134",
         "long":"113.97902",
-        "name_tc":"港鐵兆康站 (北) (輕鐵兆康站)",
-        "name_en":"MTR Siu Hong Station (North) (LR Siu Hong Stop)",
+        "name_tc":"港鐵兆康站 (北)",
+        "name_en":"MTR Siu Hong Station (North)",
         "referenceId":"K54A"
     },
     {
@@ -4375,8 +4375,8 @@
         "stop":"K54A-D010",
         "lat":"22.4134",
         "long":"113.97902",
-        "name_tc":"港鐵兆康站 (北) (輕鐵兆康站)",
-        "name_en":"MTR Siu Hong Station (North) (LR Siu Hong Stop)",
+        "name_tc":"港鐵兆康站 (北)",
+        "name_en":"MTR Siu Hong Station (North)",
         "referenceId":"K54A"
     },
     {
@@ -4483,8 +4483,8 @@
         "stop":"K58-U030",
         "lat":"22.410247",
         "long":"113.978583",
-        "name_tc":"港鐵兆康站 (南) (輕鐵兆康站)",
-        "name_en":"MTR Siu Hong Station (South) (LR Siu Hong Stop)",
+        "name_tc":"港鐵兆康站 (南)",
+        "name_en":"MTR Siu Hong Station (South)",
         "referenceId":"K58"
     },
     {
@@ -4795,8 +4795,8 @@
         "stop":"K58-U290",
         "lat":"22.372023",
         "long":"114.003593",
-        "name_tc":"掃管笏 (鄭任安夫人千禧小學)",
-        "name_en":"So Kwun Wat (Mrs. Cheng Yam On Millennium School)",
+        "name_tc":"掃管笏",
+        "name_en":"So Kwun Wat",
         "referenceId":"K58"
     },
     {
@@ -4855,8 +4855,8 @@
         "stop":"K58-D002",
         "lat":"22.372023",
         "long":"114.003593",
-        "name_tc":"掃管笏  (鄭任安夫人千禧小學)",
-        "name_en":"So Kwun Wat (Mrs. Cheng Yam On Millennium School)",
+        "name_tc":"掃管笏",
+        "name_en":"So Kwun Wat",
         "referenceId":"K58"
     },
     {
@@ -5047,8 +5047,8 @@
         "stop":"K58-D080",
         "lat":"22.39395",
         "long":"113.9737",
-        "name_tc":"輕鐵屯門站 (港鐵屯門站)",
-        "name_en":"LR Tuen Mun Stop (MTR Tuen Mun Station)",
+        "name_tc":"輕鐵屯門站",
+        "name_en":"LR Tuen Mun Stop",
         "referenceId":"K58"
     },
     {
@@ -5179,8 +5179,8 @@
         "stop":"K58-D190",
         "lat":"22.410378",
         "long":"113.978607",
-        "name_tc":"港鐵兆康站 (南) (輕鐵兆康站)",
-        "name_en":"MTR Siu Hong Station (South) (LR Siu Hong Stop)",
+        "name_tc":"港鐵兆康站 (南)",
+        "name_en":"MTR Siu Hong Station (South)",
         "referenceId":"K58"
     },
     {
@@ -5239,8 +5239,8 @@
         "stop":"K65-U010",
         "lat":"22.446443",
         "long":"114.034518",
-        "name_tc":"元朗站 (輕鐵元朗站) (港鐵元朗站)",
-        "name_en":"Yuen Long Station (LR Yuen Long Stop) (MTR Yuen Long Station)",
+        "name_tc":"元朗站",
+        "name_en":"Yuen Long Station",
         "referenceId":"K65"
     },
     {
@@ -5371,8 +5371,8 @@
         "stop":"K65-U120",
         "lat":"22.44692696",
         "long":"114.003126",
-        "name_tc":"天盛苑 (港鐵天水圍站)",
-        "name_en":"Tin Shing Court (MTR Tin Shui Wai Station)",
+        "name_tc":"天盛苑",
+        "name_en":"Tin Shing Court",
         "referenceId":"K65"
     },
     {
@@ -5623,8 +5623,8 @@
         "stop":"K65-D100",
         "lat":"22.44694096",
         "long":"114.00282",
-        "name_tc":"天盛苑 (港鐵天水圍站)",
-        "name_en":"Tin Shing Court (MTR Tin Shui Wai Station)",
+        "name_tc":"天盛苑",
+        "name_en":"Tin Shing Court",
         "referenceId":"K65"
     },
     {
@@ -5731,8 +5731,8 @@
         "stop":"K65-D190",
         "lat":"22.446443",
         "long":"114.034518",
-        "name_tc":"元朗站 (輕鐵元朗站, 港鐵元朗站)",
-        "name_en":"Yuen Long Station (LR Yuen Long Stop, MTR Yuen Long Station)",
+        "name_tc":"元朗站",
+        "name_en":"Yuen Long Station",
         "referenceId":"K65"
     },
     {
@@ -5743,8 +5743,8 @@
         "stop":"K65A-U010",
         "lat":"22.44654",
         "long":"114.0037516",
-        "name_tc":"天水圍站 (輕鐵天水圍站)",
-        "name_en":"Tin Shui Wai Station (LR Tin Shui Wai Stop)",
+        "name_tc":"天水圍站",
+        "name_en":"Tin Shui Wai Station",
         "referenceId":"K65A"
     },
     {
@@ -5755,8 +5755,8 @@
         "stop":"K65A-U020",
         "lat":"22.44692696",
         "long":"114.003126",
-        "name_tc":"天盛苑 (港鐵天水圍站)",
-        "name_en":"Tin Shing Court (MTR Tin Shui Wai Station)",
+        "name_tc":"天盛苑",
+        "name_en":"Tin Shing Court",
         "referenceId":"K65A"
     },
     {
@@ -6007,8 +6007,8 @@
         "stop":"K65A-D100",
         "lat":"22.44694096",
         "long":"114.00282",
-        "name_tc":"天盛苑 (港鐵天水圍站)",
-        "name_en":"Tin Shing Court (MTR Tin Shui Wai Station)",
+        "name_tc":"天盛苑",
+        "name_en":"Tin Shing Court",
         "referenceId":"K65A"
     },
     {
@@ -6019,8 +6019,8 @@
         "stop":"K65A-D110",
         "lat":"22.44654",
         "long":"114.0037516",
-        "name_tc":"天水圍站 (輕鐵天水圍站)",
-        "name_en":"Tin Shui Wai Station (LR Tin Shui Wai Stop)",
+        "name_tc":"天水圍站",
+        "name_en":"Tin Shui Wai Station",
         "referenceId":"K65A"
     },
     {
@@ -6055,8 +6055,8 @@
         "stop":"K66-U030",
         "lat":"22.447672",
         "long":"114.023295",
-        "name_tc":"屏昌徑 (港鐵朗屏站)",
-        "name_en":"Ping Cheong Path (MTR Long Ping Station)",
+        "name_tc":"屏昌徑",
+        "name_en":"Ping Cheong Path",
         "referenceId":"K66"
     },
     {
@@ -6079,8 +6079,8 @@
         "stop":"K66-U050",
         "lat":"22.4434668",
         "long":"114.0223167",
-        "name_tc":"元朗大會堂 (輕鐵豐年路站)",
-        "name_en":"Yuen Long Town Hall (LR Fung Nin Road Stop)",
+        "name_tc":"元朗大會堂",
+        "name_en":"Yuen Long Town Hall",
         "referenceId":"K66"
     },
     {
@@ -6511,8 +6511,8 @@
         "stop":"K66-D190",
         "lat":"22.44362078",
         "long":"114.0222338",
-        "name_tc":"元朗大會堂 (輕鐵豐年路站)",
-        "name_en":"Yuen Long Town Hall (LR Fung Nin Road Stop)",
+        "name_tc":"元朗大會堂",
+        "name_en":"Yuen Long Town Hall",
         "referenceId":"K66"
     },
     {
@@ -6535,8 +6535,8 @@
         "stop":"K66-D210",
         "lat":"22.44785153",
         "long":"114.0227269",
-        "name_tc":"朗屏邨悅屏樓 (港鐵朗屏站)",
-        "name_en":"Yuet Ping House, Long Ping Estate (MTR Long Ping Station)",
+        "name_tc":"朗屏邨悅屏樓",
+        "name_en":"Yuet Ping House, Long Ping Estate",
         "referenceId":"K66"
     },
     {
@@ -6577,7 +6577,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K66",
+        "route":"K66-1",
         "bound":"O",
         "stopSeq":"1",
         "stop":"K66-D010",
@@ -6589,7 +6589,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K66",
+        "route":"K66-1",
         "bound":"O",
         "stopSeq":"2",
         "stop":"K66-D020",
@@ -6601,7 +6601,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K66",
+        "route":"K66-1",
         "bound":"O",
         "stopSeq":"3",
         "stop":"K66-D030",
@@ -6613,7 +6613,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K66",
+        "route":"K66-1",
         "bound":"O",
         "stopSeq":"4",
         "stop":"K66-D040",
@@ -6625,7 +6625,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K66",
+        "route":"K66-1",
         "bound":"O",
         "stopSeq":"5",
         "stop":"K66-D050",
@@ -6637,7 +6637,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K66",
+        "route":"K66-1",
         "bound":"O",
         "stopSeq":"6",
         "stop":"K66-D060",
@@ -6649,7 +6649,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K66",
+        "route":"K66-1",
         "bound":"O",
         "stopSeq":"7",
         "stop":"K66-D070",
@@ -6661,7 +6661,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K66",
+        "route":"K66-1",
         "bound":"O",
         "stopSeq":"8",
         "stop":"K66-D080",
@@ -6673,7 +6673,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K66",
+        "route":"K66-1",
         "bound":"O",
         "stopSeq":"9",
         "stop":"K66-D090",
@@ -6685,7 +6685,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K66",
+        "route":"K66-1",
         "bound":"O",
         "stopSeq":"10",
         "stop":"K66-D100",
@@ -6697,7 +6697,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K66",
+        "route":"K66-1",
         "bound":"O",
         "stopSeq":"11",
         "stop":"K66-D110",
@@ -6709,7 +6709,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K66",
+        "route":"K66-1",
         "bound":"O",
         "stopSeq":"12",
         "stop":"K66-D120",
@@ -6721,7 +6721,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K66",
+        "route":"K66-1",
         "bound":"O",
         "stopSeq":"13",
         "stop":"K66-D130",
@@ -6733,7 +6733,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K66",
+        "route":"K66-1",
         "bound":"O",
         "stopSeq":"14",
         "stop":"K66-D140",
@@ -6745,7 +6745,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K66",
+        "route":"K66-1",
         "bound":"O",
         "stopSeq":"15",
         "stop":"K66-D150",
@@ -6757,7 +6757,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K66",
+        "route":"K66-1",
         "bound":"O",
         "stopSeq":"16",
         "stop":"K66-D160",
@@ -6769,7 +6769,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K66",
+        "route":"K66-1",
         "bound":"O",
         "stopSeq":"17",
         "stop":"K66-D170",
@@ -6781,7 +6781,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K66",
+        "route":"K66-1",
         "bound":"O",
         "stopSeq":"18",
         "stop":"K66-D180",
@@ -6793,7 +6793,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K66",
+        "route":"K66-1",
         "bound":"O",
         "stopSeq":"19",
         "stop":"K66-D190",
@@ -6805,7 +6805,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K66",
+        "route":"K66-1",
         "bound":"O",
         "stopSeq":"20",
         "stop":"K66-D200",
@@ -6817,7 +6817,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K66",
+        "route":"K66-1",
         "bound":"O",
         "stopSeq":"21",
         "stop":"K66-D210",
@@ -6829,7 +6829,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K66",
+        "route":"K66-2",
         "bound":"O",
         "stopSeq":"1",
         "stop":"K66-D010",
@@ -6841,7 +6841,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K66",
+        "route":"K66-2",
         "bound":"O",
         "stopSeq":"2",
         "stop":"K66-D020",
@@ -6853,7 +6853,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K66",
+        "route":"K66-2",
         "bound":"O",
         "stopSeq":"3",
         "stop":"K66-D030",
@@ -6865,7 +6865,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K66",
+        "route":"K66-2",
         "bound":"O",
         "stopSeq":"4",
         "stop":"K66-D040",
@@ -6877,7 +6877,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K66",
+        "route":"K66-2",
         "bound":"O",
         "stopSeq":"5",
         "stop":"K66-D050",
@@ -6889,7 +6889,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K66",
+        "route":"K66-2",
         "bound":"O",
         "stopSeq":"6",
         "stop":"K66-D060",
@@ -6901,7 +6901,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K66",
+        "route":"K66-2",
         "bound":"O",
         "stopSeq":"7",
         "stop":"K66-D070",
@@ -6913,7 +6913,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K66",
+        "route":"K66-2",
         "bound":"O",
         "stopSeq":"8",
         "stop":"K66-D080",
@@ -6925,7 +6925,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K66",
+        "route":"K66-2",
         "bound":"O",
         "stopSeq":"9",
         "stop":"K66-D090",
@@ -6937,7 +6937,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K66",
+        "route":"K66-2",
         "bound":"O",
         "stopSeq":"10",
         "stop":"K66-D100",
@@ -6949,7 +6949,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K66",
+        "route":"K66-2",
         "bound":"O",
         "stopSeq":"11",
         "stop":"K66-D110",
@@ -6961,7 +6961,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K66",
+        "route":"K66-2",
         "bound":"O",
         "stopSeq":"12",
         "stop":"K66-D120",
@@ -6973,7 +6973,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K66",
+        "route":"K66-2",
         "bound":"O",
         "stopSeq":"13",
         "stop":"K66-D130",
@@ -6985,7 +6985,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K66",
+        "route":"K66-2",
         "bound":"O",
         "stopSeq":"14",
         "stop":"K66-D140",
@@ -6997,7 +6997,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K66",
+        "route":"K66-2",
         "bound":"O",
         "stopSeq":"15",
         "stop":"K66-D150",
@@ -7009,7 +7009,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K66",
+        "route":"K66-2",
         "bound":"O",
         "stopSeq":"16",
         "stop":"K66-D160",
@@ -7021,7 +7021,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K66",
+        "route":"K66-2",
         "bound":"O",
         "stopSeq":"17",
         "stop":"K66-D170",
@@ -7033,7 +7033,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K66",
+        "route":"K66-2",
         "bound":"O",
         "stopSeq":"18",
         "stop":"K66-D180",
@@ -7045,7 +7045,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K66",
+        "route":"K66-3",
         "bound":"O",
         "stopSeq":"1",
         "stop":"K66-D060",
@@ -7057,7 +7057,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K66",
+        "route":"K66-3",
         "bound":"O",
         "stopSeq":"2",
         "stop":"K66-D070",
@@ -7069,7 +7069,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K66",
+        "route":"K66-3",
         "bound":"O",
         "stopSeq":"3",
         "stop":"K66-D080",
@@ -7081,7 +7081,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K66",
+        "route":"K66-3",
         "bound":"O",
         "stopSeq":"4",
         "stop":"K66-D090",
@@ -7093,7 +7093,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K66",
+        "route":"K66-3",
         "bound":"O",
         "stopSeq":"5",
         "stop":"K66-D100",
@@ -7105,7 +7105,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K66",
+        "route":"K66-3",
         "bound":"O",
         "stopSeq":"6",
         "stop":"K66-D110",
@@ -7117,7 +7117,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K66",
+        "route":"K66-3",
         "bound":"O",
         "stopSeq":"7",
         "stop":"K66-D120",
@@ -7129,7 +7129,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K66",
+        "route":"K66-3",
         "bound":"O",
         "stopSeq":"8",
         "stop":"K66-D130",
@@ -7141,7 +7141,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K66",
+        "route":"K66-3",
         "bound":"O",
         "stopSeq":"9",
         "stop":"K66-D140",
@@ -7153,7 +7153,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K66",
+        "route":"K66-3",
         "bound":"O",
         "stopSeq":"10",
         "stop":"K66-D150",
@@ -7165,7 +7165,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K66",
+        "route":"K66-3",
         "bound":"O",
         "stopSeq":"11",
         "stop":"K66-D160",
@@ -7177,7 +7177,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K66",
+        "route":"K66-3",
         "bound":"O",
         "stopSeq":"12",
         "stop":"K66-D170",
@@ -7189,7 +7189,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K66",
+        "route":"K66-3",
         "bound":"O",
         "stopSeq":"13",
         "stop":"K66-D180",
@@ -7201,7 +7201,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K66",
+        "route":"K66-3",
         "bound":"O",
         "stopSeq":"14",
         "stop":"K66-D190",
@@ -7213,7 +7213,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K66",
+        "route":"K66-3",
         "bound":"O",
         "stopSeq":"15",
         "stop":"K66-D200",
@@ -7225,7 +7225,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K66",
+        "route":"K66-3",
         "bound":"O",
         "stopSeq":"16",
         "stop":"K66-D210",
@@ -7237,7 +7237,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K66",
+        "route":"K66-3",
         "bound":"O",
         "stopSeq":"17",
         "stop":"K66-D220",
@@ -7249,7 +7249,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K66",
+        "route":"K66-3",
         "bound":"O",
         "stopSeq":"18",
         "stop":"K66-D230",
@@ -7261,7 +7261,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K66",
+        "route":"K66-3",
         "bound":"O",
         "stopSeq":"19",
         "stop":"K66-D240",
@@ -7387,8 +7387,8 @@
         "stop":"K68-U100",
         "lat":"22.45078121",
         "long":"114.0229286",
-        "name_tc":"朗屏 (巴士總站)",
-        "name_en":"Long Ping (Bus Terminus)",
+        "name_tc":"朗屏",
+        "name_en":"Long Ping",
         "referenceId":"K68"
     },
     {
@@ -7411,8 +7411,8 @@
         "stop":"K68-U120",
         "lat":"22.447648",
         "long":"114.023001",
-        "name_tc":"屏昌徑 (港鐵朗屏站)",
-        "name_en":"Ping Cheong Path (MTR Long Ping Station)",
+        "name_tc":"屏昌徑",
+        "name_en":"Ping Cheong Path",
         "referenceId":"K68"
     },
     {
@@ -7435,8 +7435,8 @@
         "stop":"K68-U140",
         "lat":"22.442588",
         "long":"114.022245",
-        "name_tc":"聿修堂 (輕鐵豐年路站)",
-        "name_en":"Lut Sau Hall (LR Fung Nin Road Stop)",
+        "name_tc":"聿修堂",
+        "name_en":"Lut Sau Hall",
         "referenceId":"K68"
     },
     {
@@ -7555,8 +7555,8 @@
         "stop":"K68-D070",
         "lat":"22.444676",
         "long":"114.023705",
-        "name_tc":"元朗廣場 (輕鐵豐年路站)",
-        "name_en":"Yuen Long Plaza (LR Fung Nin Road Stop)",
+        "name_tc":"元朗廣場",
+        "name_en":"Yuen Long Plaza",
         "referenceId":"K68"
     },
     {
@@ -7579,8 +7579,8 @@
         "stop":"K68-D090",
         "lat":"22.447538",
         "long":"114.026826",
-        "name_tc":"大橋村 (港鐵朗屏站)",
-        "name_en":"Tai Kiu Tsuen (MTR Long Ping Station)",
+        "name_tc":"大橋村",
+        "name_en":"Tai Kiu Tsuen",
         "referenceId":"K68"
     },
     {
@@ -7615,8 +7615,8 @@
         "stop":"K68-D120",
         "lat":"22.45078121",
         "long":"114.0229286",
-        "name_tc":"朗屏 (巴士總站)",
-        "name_en":"Long Ping (Bus Terminus)",
+        "name_tc":"朗屏",
+        "name_en":"Long Ping",
         "referenceId":"K68"
     },
     {
@@ -7729,7 +7729,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-1",
         "bound":"O",
         "stopSeq":"1",
         "stop":"K68-U160",
@@ -7741,7 +7741,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-1",
         "bound":"O",
         "stopSeq":"2",
         "stop":"K68-U170",
@@ -7753,7 +7753,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-1",
         "bound":"O",
         "stopSeq":"3",
         "stop":"K68-D010",
@@ -7765,7 +7765,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-1",
         "bound":"O",
         "stopSeq":"4",
         "stop":"K68-D020",
@@ -7777,7 +7777,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-1",
         "bound":"O",
         "stopSeq":"5",
         "stop":"K68-D030",
@@ -7789,7 +7789,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-1",
         "bound":"O",
         "stopSeq":"6",
         "stop":"K68-D040",
@@ -7801,7 +7801,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-1",
         "bound":"O",
         "stopSeq":"7",
         "stop":"K68-D050",
@@ -7813,7 +7813,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-1",
         "bound":"O",
         "stopSeq":"8",
         "stop":"K68-D060",
@@ -7825,7 +7825,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-1",
         "bound":"O",
         "stopSeq":"9",
         "stop":"K68-D070",
@@ -7837,7 +7837,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-1",
         "bound":"O",
         "stopSeq":"10",
         "stop":"K68-D080",
@@ -7849,7 +7849,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-1",
         "bound":"O",
         "stopSeq":"11",
         "stop":"K68-D090",
@@ -7861,7 +7861,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-1",
         "bound":"O",
         "stopSeq":"12",
         "stop":"K68-D100",
@@ -7873,7 +7873,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-1",
         "bound":"O",
         "stopSeq":"13",
         "stop":"K68-D110",
@@ -7885,7 +7885,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-1",
         "bound":"O",
         "stopSeq":"14",
         "stop":"K68-D120",
@@ -7897,7 +7897,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-1",
         "bound":"O",
         "stopSeq":"15",
         "stop":"K68-D130",
@@ -7909,7 +7909,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-1",
         "bound":"O",
         "stopSeq":"16",
         "stop":"K68-D140",
@@ -7921,7 +7921,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-1",
         "bound":"O",
         "stopSeq":"17",
         "stop":"K68-D150",
@@ -7933,7 +7933,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-1",
         "bound":"O",
         "stopSeq":"18",
         "stop":"K68-D160",
@@ -7945,7 +7945,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-1",
         "bound":"O",
         "stopSeq":"19",
         "stop":"K68-D170",
@@ -7957,7 +7957,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-1",
         "bound":"O",
         "stopSeq":"20",
         "stop":"K68-D180",
@@ -7969,7 +7969,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-1",
         "bound":"O",
         "stopSeq":"21",
         "stop":"K68-D190",
@@ -7981,7 +7981,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-1",
         "bound":"O",
         "stopSeq":"22",
         "stop":"K68-D200",
@@ -7993,7 +7993,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-1",
         "bound":"O",
         "stopSeq":"23",
         "stop":"K68-U011",
@@ -8005,7 +8005,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-2",
         "bound":"O",
         "stopSeq":"1",
         "stop":"K68-D070",
@@ -8017,7 +8017,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-2",
         "bound":"O",
         "stopSeq":"2",
         "stop":"K68-D080",
@@ -8029,7 +8029,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-2",
         "bound":"O",
         "stopSeq":"3",
         "stop":"K68-D090",
@@ -8041,7 +8041,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-2",
         "bound":"O",
         "stopSeq":"4",
         "stop":"K68-D100",
@@ -8053,7 +8053,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-2",
         "bound":"O",
         "stopSeq":"5",
         "stop":"K68-D110",
@@ -8065,7 +8065,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-2",
         "bound":"O",
         "stopSeq":"6",
         "stop":"K68-D120",
@@ -8077,7 +8077,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-2",
         "bound":"O",
         "stopSeq":"7",
         "stop":"K68-D130",
@@ -8089,7 +8089,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-2",
         "bound":"O",
         "stopSeq":"8",
         "stop":"K68-D140",
@@ -8101,7 +8101,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-2",
         "bound":"O",
         "stopSeq":"9",
         "stop":"K68-D150",
@@ -8113,7 +8113,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-2",
         "bound":"O",
         "stopSeq":"10",
         "stop":"K68-D160",
@@ -8125,7 +8125,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-2",
         "bound":"O",
         "stopSeq":"11",
         "stop":"K68-D170",
@@ -8137,7 +8137,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-2",
         "bound":"O",
         "stopSeq":"12",
         "stop":"K68-D180",
@@ -8149,7 +8149,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-2",
         "bound":"O",
         "stopSeq":"13",
         "stop":"K68-D190",
@@ -8161,7 +8161,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-2",
         "bound":"O",
         "stopSeq":"14",
         "stop":"K68-D200",
@@ -8173,7 +8173,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-2",
         "bound":"O",
         "stopSeq":"15",
         "stop":"K68-U011",
@@ -8185,7 +8185,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-3",
         "bound":"O",
         "stopSeq":"1",
         "stop":"K68-D090",
@@ -8197,7 +8197,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-3",
         "bound":"O",
         "stopSeq":"2",
         "stop":"K68-D100",
@@ -8209,7 +8209,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-3",
         "bound":"O",
         "stopSeq":"3",
         "stop":"K68-D110",
@@ -8221,7 +8221,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-3",
         "bound":"O",
         "stopSeq":"4",
         "stop":"K68-D120",
@@ -8233,7 +8233,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-3",
         "bound":"O",
         "stopSeq":"5",
         "stop":"K68-D130",
@@ -8245,7 +8245,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-3",
         "bound":"O",
         "stopSeq":"6",
         "stop":"K68-D140",
@@ -8257,7 +8257,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-3",
         "bound":"O",
         "stopSeq":"7",
         "stop":"K68-D150",
@@ -8269,7 +8269,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-3",
         "bound":"O",
         "stopSeq":"8",
         "stop":"K68-D160",
@@ -8281,7 +8281,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-3",
         "bound":"O",
         "stopSeq":"9",
         "stop":"K68-D170",
@@ -8293,7 +8293,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-3",
         "bound":"O",
         "stopSeq":"10",
         "stop":"K68-D180",
@@ -8305,7 +8305,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-3",
         "bound":"O",
         "stopSeq":"11",
         "stop":"K68-D190",
@@ -8317,7 +8317,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-3",
         "bound":"O",
         "stopSeq":"12",
         "stop":"K68-D200",
@@ -8329,7 +8329,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-3",
         "bound":"O",
         "stopSeq":"13",
         "stop":"K68-U011",
@@ -8341,7 +8341,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-4",
         "bound":"O",
         "stopSeq":"1",
         "stop":"K68-U010",
@@ -8353,7 +8353,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-4",
         "bound":"O",
         "stopSeq":"2",
         "stop":"K68-U020",
@@ -8365,7 +8365,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-4",
         "bound":"O",
         "stopSeq":"3",
         "stop":"K68-U030",
@@ -8377,7 +8377,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-4",
         "bound":"O",
         "stopSeq":"4",
         "stop":"K68-U040",
@@ -8389,7 +8389,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-4",
         "bound":"O",
         "stopSeq":"5",
         "stop":"K68-U050",
@@ -8401,7 +8401,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-4",
         "bound":"O",
         "stopSeq":"6",
         "stop":"K68-U060",
@@ -8413,7 +8413,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-4",
         "bound":"O",
         "stopSeq":"7",
         "stop":"K68-U070",
@@ -8425,7 +8425,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-4",
         "bound":"O",
         "stopSeq":"8",
         "stop":"K68-U080",
@@ -8437,7 +8437,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-4",
         "bound":"O",
         "stopSeq":"9",
         "stop":"K68-U090",
@@ -8449,7 +8449,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-4",
         "bound":"O",
         "stopSeq":"10",
         "stop":"K68-U100",
@@ -8461,7 +8461,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-4",
         "bound":"O",
         "stopSeq":"11",
         "stop":"K68-U110",
@@ -8473,7 +8473,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K68",
+        "route":"K68-4",
         "bound":"O",
         "stopSeq":"12",
         "stop":"K68-D090",
@@ -8599,8 +8599,8 @@
         "stop":"K73-U100",
         "lat":"22.45078121",
         "long":"114.0229286",
-        "name_tc":"朗屏 (巴士總站)",
-        "name_en":"Long Ping (Bus Terminus)",
+        "name_tc":"朗屏",
+        "name_en":"Long Ping",
         "referenceId":"K73"
     },
     {
@@ -8623,8 +8623,8 @@
         "stop":"K73-U120",
         "lat":"22.445181",
         "long":"114.024919",
-        "name_tc":"元朗西 (輕鐵豐年路站)",
-        "name_en":"Yuen Long West (LR Fung Nin Road Stop)",
+        "name_tc":"元朗西",
+        "name_en":"Yuen Long West",
         "referenceId":"K73"
     },
     {
@@ -8635,8 +8635,8 @@
         "stop":"K73-D010",
         "lat":"22.445181",
         "long":"114.024919",
-        "name_tc":"元朗西 (輕鐵豐年路站)",
-        "name_en":"Yuen Long West (LR Fung Nin Road Stop)",
+        "name_tc":"元朗西",
+        "name_en":"Yuen Long West",
         "referenceId":"K73"
     },
     {
@@ -8659,8 +8659,8 @@
         "stop":"K73-D030",
         "lat":"22.447489",
         "long":"114.026856",
-        "name_tc":"大橋村 (港鐵朗屏站)",
-        "name_en":"Tai Kiu Tsuen (MTR Long Ping Station)",
+        "name_tc":"大橋村",
+        "name_en":"Tai Kiu Tsuen",
         "referenceId":"K73"
     },
     {
@@ -8691,19 +8691,19 @@
         "co":"MTR_BUS",
         "route":"K73",
         "bound":"I",
-        "stopSeq":"7",
+        "stopSeq":"6",
         "stop":"K73-D070",
         "lat":"22.45078121",
         "long":"114.0229286",
-        "name_tc":"朗屏 (巴士總站)",
-        "name_en":"Long Ping (Bus Terminus)",
+        "name_tc":"朗屏",
+        "name_en":"Long Ping",
         "referenceId":"K73"
     },
     {
         "co":"MTR_BUS",
         "route":"K73",
         "bound":"I",
-        "stopSeq":"8",
+        "stopSeq":"7",
         "stop":"K73-D080",
         "lat":"22.448299",
         "long":"114.018562",
@@ -8715,7 +8715,7 @@
         "co":"MTR_BUS",
         "route":"K73",
         "bound":"I",
-        "stopSeq":"9",
+        "stopSeq":"8",
         "stop":"K73-D090",
         "lat":"22.453358",
         "long":"114.00589",
@@ -8727,7 +8727,7 @@
         "co":"MTR_BUS",
         "route":"K73",
         "bound":"I",
-        "stopSeq":"10",
+        "stopSeq":"9",
         "stop":"K73-D100",
         "lat":"22.455038",
         "long":"114.007159",
@@ -8739,7 +8739,7 @@
         "co":"MTR_BUS",
         "route":"K73",
         "bound":"I",
-        "stopSeq":"11",
+        "stopSeq":"10",
         "stop":"K73-D110",
         "lat":"22.458987",
         "long":"114.005282",
@@ -8751,7 +8751,7 @@
         "co":"MTR_BUS",
         "route":"K73",
         "bound":"I",
-        "stopSeq":"12",
+        "stopSeq":"11",
         "stop":"K73-D120",
         "lat":"22.460486",
         "long":"114.004634",
@@ -8763,7 +8763,7 @@
         "co":"MTR_BUS",
         "route":"K73",
         "bound":"I",
-        "stopSeq":"13",
+        "stopSeq":"12",
         "stop":"K73-D130",
         "lat":"22.463375",
         "long":"114.00392",
@@ -8775,7 +8775,7 @@
         "co":"MTR_BUS",
         "route":"K73",
         "bound":"I",
-        "stopSeq":"14",
+        "stopSeq":"13",
         "stop":"K73-D140",
         "lat":"22.465398",
         "long":"114.000072",
@@ -8787,7 +8787,7 @@
         "co":"MTR_BUS",
         "route":"K73",
         "bound":"I",
-        "stopSeq":"15",
+        "stopSeq":"14",
         "stop":"K73-D150",
         "lat":"22.468127",
         "long":"113.999183",
@@ -8799,7 +8799,7 @@
         "co":"MTR_BUS",
         "route":"K73",
         "bound":"I",
-        "stopSeq":"16",
+        "stopSeq":"15",
         "stop":"K73-D160",
         "lat":"22.469006",
         "long":"113.999661",
@@ -8809,7 +8809,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K73",
+        "route":"K73-1",
         "bound":"O",
         "stopSeq":"1",
         "stop":"K73-U025",
@@ -8821,7 +8821,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K73",
+        "route":"K73-1",
         "bound":"O",
         "stopSeq":"2",
         "stop":"K73-U045",
@@ -8833,7 +8833,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K73",
+        "route":"K73-1",
         "bound":"O",
         "stopSeq":"3",
         "stop":"K73-U060",
@@ -8845,7 +8845,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K73",
+        "route":"K73-1",
         "bound":"O",
         "stopSeq":"4",
         "stop":"K73-U070",
@@ -8857,7 +8857,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K73",
+        "route":"K73-1",
         "bound":"O",
         "stopSeq":"5",
         "stop":"K73-U080",
@@ -8869,7 +8869,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K73",
+        "route":"K73-1",
         "bound":"O",
         "stopSeq":"6",
         "stop":"K73-U090",
@@ -8881,7 +8881,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K73",
+        "route":"K73-1",
         "bound":"O",
         "stopSeq":"7",
         "stop":"K73-U100",
@@ -8893,7 +8893,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K73",
+        "route":"K73-1",
         "bound":"O",
         "stopSeq":"8",
         "stop":"K73-U110",
@@ -8905,7 +8905,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K73",
+        "route":"K73-1",
         "bound":"O",
         "stopSeq":"9",
         "stop":"K73-U120",
@@ -8917,7 +8917,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K73",
+        "route":"K73-2",
         "bound":"O",
         "stopSeq":"1",
         "stop":"K73-U050",
@@ -8929,7 +8929,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K73",
+        "route":"K73-2",
         "bound":"O",
         "stopSeq":"2",
         "stop":"K73-U060",
@@ -8941,7 +8941,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K73",
+        "route":"K73-2",
         "bound":"O",
         "stopSeq":"3",
         "stop":"K73-U070",
@@ -8953,7 +8953,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K73",
+        "route":"K73-2",
         "bound":"O",
         "stopSeq":"4",
         "stop":"K73-U080",
@@ -8965,7 +8965,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K73",
+        "route":"K73-2",
         "bound":"O",
         "stopSeq":"5",
         "stop":"K73-U090",
@@ -8977,7 +8977,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K73",
+        "route":"K73-2",
         "bound":"O",
         "stopSeq":"6",
         "stop":"K73-U100",
@@ -8989,7 +8989,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K73",
+        "route":"K73-2",
         "bound":"O",
         "stopSeq":"7",
         "stop":"K73-U110",
@@ -9001,7 +9001,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K73",
+        "route":"K73-2",
         "bound":"O",
         "stopSeq":"8",
         "stop":"K73-U120",
@@ -9103,8 +9103,8 @@
         "stop":"K74-U050",
         "lat":"22.450549",
         "long":"114.022688",
-        "name_tc":"朗屏 (巴士總站)",
-        "name_en":"Long Ping (Bus Terminus)",
+        "name_tc":"朗屏",
+        "name_en":"Long Ping",
         "referenceId":"K74"
     },
     {
@@ -9127,8 +9127,8 @@
         "stop":"K74-U070",
         "lat":"22.44467",
         "long":"114.023718",
-        "name_tc":"元朗廣場 (輕鐵豐年路站)",
-        "name_en":"Yuen Long Plaza (LR Fung Nin Road Stop)",
+        "name_tc":"元朗廣場",
+        "name_en":"Yuen Long Plaza",
         "referenceId":"K74"
     },
     {
@@ -9151,8 +9151,8 @@
         "stop":"K74-U090",
         "lat":"22.446625",
         "long":"114.0349444",
-        "name_tc":"港鐵元朗站(朗日路)  (港鐵元朗站)",
-        "name_en":"MTR Yuen Long Station (Long Yat Road) (MTR Yuen Long Station)",
+        "name_tc":"港鐵元朗站",
+        "name_en":"MTR Yuen Long Station",
         "referenceId":"K74"
     },
     {
@@ -9187,8 +9187,8 @@
         "stop":"K74-D020",
         "lat":"22.44403889",
         "long":"114.0439444",
-        "name_tc":"東華三院馬振玉中學(近朗善邨)",
-        "name_en":"TWGHs C.Y.Ma Memorial College (near Long Shin Estate)",
+        "name_tc":"東華三院馬振玉中學",
+        "name_en":"TWGHs C.Y.Ma Memorial College",
         "referenceId":"K74"
     },
     {
@@ -9199,8 +9199,8 @@
         "stop":"K74-D030",
         "lat":"22.447487",
         "long":"114.026853",
-        "name_tc":"大橋村 (港鐵朗屏站)",
-        "name_en":"Tai Kiu Tsuen (MTR Long Ping Station)",
+        "name_tc":"大橋村",
+        "name_en":"Tai Kiu Tsuen",
         "referenceId":"K74"
     },
     {
@@ -9235,8 +9235,8 @@
         "stop":"K74-D060",
         "lat":"22.450549",
         "long":"114.022688",
-        "name_tc":"朗屏 (巴士總站)",
-        "name_en":"Long Ping (Bus Terminus)",
+        "name_tc":"朗屏",
+        "name_en":"Long Ping",
         "referenceId":"K74"
     },
     {
@@ -9331,8 +9331,8 @@
         "stop":"K75A-U010",
         "lat":"22.44654",
         "long":"114.0037516",
-        "name_tc":"天水圍站 (輕鐵天水圍站)",
-        "name_en":"Tin Shui Wai Station (LR Tin Shui Wai Stop)",
+        "name_tc":"天水圍站",
+        "name_en":"Tin Shui Wai Station",
         "referenceId":"K75A"
     },
     {
@@ -9343,8 +9343,8 @@
         "stop":"K75A-U020",
         "lat":"22.446839",
         "long":"114.00307",
-        "name_tc":"天盛苑 (港鐵天水圍站)",
-        "name_en":"Tin Shing Court (MTR Tin Shui Wai Station)",
+        "name_tc":"天盛苑",
+        "name_en":"Tin Shing Court",
         "referenceId":"K75A"
     },
     {
@@ -9487,8 +9487,8 @@
         "stop":"K75A-D110",
         "lat":"22.446928",
         "long":"114.002891",
-        "name_tc":"天盛苑 (港鐵天水圍站)",
-        "name_en":"Tin Shing Court (MTR Tin Shui Wai Station)",
+        "name_tc":"天盛苑",
+        "name_en":"Tin Shing Court",
         "referenceId":"K75A"
     },
     {
@@ -9499,8 +9499,8 @@
         "stop":"K75A-U011",
         "lat":"22.44654",
         "long":"114.0037516",
-        "name_tc":"天水圍站 (輕鐵天水圍站)",
-        "name_en":"Tin Shui Wai Station (LR Tin Shui Wai Stop)",
+        "name_tc":"天水圍站",
+        "name_en":"Tin Shui Wai Station",
         "referenceId":"K75A"
     },
     {
@@ -9559,8 +9559,8 @@
         "stop":"K75P-U050",
         "lat":"22.446917",
         "long":"114.003097",
-        "name_tc":"天盛苑 (港鐵天水圍站)",
-        "name_en":"Tin Shing Court (MTR Tin Shui Wai Station)",
+        "name_tc":"天盛苑",
+        "name_en":"Tin Shing Court",
         "referenceId":"K75P"
     },
     {
@@ -9727,8 +9727,8 @@
         "stop":"K75P-D050",
         "lat":"22.446897",
         "long":"114.002789",
-        "name_tc":"天盛苑 (港鐵天水圍站)",
-        "name_en":"Tin Shing Court (MTR Tin Shui Wai Station)",
+        "name_tc":"天盛苑",
+        "name_en":"Tin Shing Court",
         "referenceId":"K75P"
     },
     {
@@ -9781,7 +9781,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K75P",
+        "route":"K75P1",
         "bound":"O",
         "stopSeq":"1",
         "stop":"K75P-D020",
@@ -9793,7 +9793,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K75P",
+        "route":"K75P1",
         "bound":"O",
         "stopSeq":"2",
         "stop":"K75P-D030",
@@ -9805,7 +9805,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K75P",
+        "route":"K75P1",
         "bound":"O",
         "stopSeq":"3",
         "stop":"K75P-D040",
@@ -9817,7 +9817,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K75P",
+        "route":"K75P1",
         "bound":"O",
         "stopSeq":"4",
         "stop":"K75P-D050",
@@ -9829,7 +9829,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K75P",
+        "route":"K75P1",
         "bound":"O",
         "stopSeq":"5",
         "stop":"K75P-D060",
@@ -9841,7 +9841,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K75P",
+        "route":"K75P1",
         "bound":"O",
         "stopSeq":"6",
         "stop":"K75P-D070",
@@ -9853,7 +9853,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K75P",
+        "route":"K75P1",
         "bound":"O",
         "stopSeq":"7",
         "stop":"K75P-D080",
@@ -9865,7 +9865,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K75P",
+        "route":"K75P1",
         "bound":"O",
         "stopSeq":"8",
         "stop":"K75P-U011",
@@ -9877,7 +9877,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K75S",
+        "route":"K75S1",
         "bound":"O",
         "stopSeq":"1",
         "stop":"K75S-U040",
@@ -9889,7 +9889,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K75S",
+        "route":"K75S1",
         "bound":"O",
         "stopSeq":"2",
         "stop":"K75S-D010",
@@ -9901,7 +9901,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K75S",
+        "route":"K75S1",
         "bound":"O",
         "stopSeq":"3",
         "stop":"K75S-D020",
@@ -9913,7 +9913,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K75S",
+        "route":"K75S1",
         "bound":"O",
         "stopSeq":"4",
         "stop":"K75S-D030",
@@ -9925,7 +9925,7 @@
     },
     {
         "co":"MTR_BUS",
-        "route":"K75S",
+        "route":"K75S1",
         "bound":"O",
         "stopSeq":"5",
         "stop":"K75S-U011",
@@ -10075,8 +10075,8 @@
         "stop":"K76-U040",
         "lat":"22.446864",
         "long":"114.002819",
-        "name_tc":"天盛苑 (港鐵天水圍站)",
-        "name_en":"Tin Shing Court (MTR Tin Shui Wai Station)",
+        "name_tc":"天盛苑",
+        "name_en":"Tin Shing Court",
         "referenceId":"K76"
     },
     {
@@ -10087,8 +10087,8 @@
         "stop":"K76-U050",
         "lat":"22.446556",
         "long":"114.003731",
-        "name_tc":"天水圍站 (港鐵天水圍站)",
-        "name_en":"Tin Shui Wai Station (MTR Tin Shui Wai Station)",
+        "name_tc":"天水圍站",
+        "name_en":"Tin Shui Wai Station",
         "referenceId":"K76"
     },
     {
@@ -10099,8 +10099,8 @@
         "stop":"K76-D010",
         "lat":"22.446556",
         "long":"114.003731",
-        "name_tc":"天水圍站 (港鐵天水圍站)",
-        "name_en":"Tin Shui Wai Station (MTR Tin Shui Wai Station)",
+        "name_tc":"天水圍站",
+        "name_en":"Tin Shui Wai Station",
         "referenceId":"K76"
     },
     {
@@ -10258,5 +10258,533 @@
         "name_tc":"濕地公園路(近天葵路)",
         "name_en":"Wetland Park Road (near Tin Kwai Road)",
         "referenceId":"K76S"
+    },
+    {
+        "co":"MTR_BUS",
+        "route":"K66A",
+        "bound":"O",
+        "stopSeq":"1",
+        "stop":"K66A-U010",
+        "lat":"22.4507812",
+        "long":"114.0229286",
+        "name_tc":"朗屏",
+        "name_en":"Long Ping",
+        "referenceId":"K66A"
+    },
+    {
+        "co":"MTR_BUS",
+        "route":"K66A",
+        "bound":"O",
+        "stopSeq":"2",
+        "stop":"K66A-U020",
+        "lat":"22.4513469",
+        "long":"114.0254022",
+        "name_tc":"楊屋村",
+        "name_en":"Yeung Uk Tsuen",
+        "referenceId":"K66A"
+    },
+    {
+        "co":"MTR_BUS",
+        "route":"K66A",
+        "bound":"O",
+        "stopSeq":"3",
+        "stop":"K66A-U030",
+        "lat":"22.447672",
+        "long":"114.023295",
+        "name_tc":"屏昌徑",
+        "name_en":"Ping Cheong Path",
+        "referenceId":"K66A"
+    },
+    {
+        "co":"MTR_BUS",
+        "route":"K66A",
+        "bound":"O",
+        "stopSeq":"4",
+        "stop":"K66A-U040",
+        "lat":"22.446002",
+        "long":"114.022607",
+        "name_tc":"元朗盲人安老院",
+        "name_en":"Yuen Long Home for the Aged Blind",
+        "referenceId":"K66A"
+    },
+    {
+        "co":"MTR_BUS",
+        "route":"K66A",
+        "bound":"O",
+        "stopSeq":"5",
+        "stop":"K66A-U050",
+        "lat":"22.4434668",
+        "long":"114.0223167",
+        "name_tc":"元朗大會堂",
+        "name_en":"Yuen Long Town Hall",
+        "referenceId":"K66A"
+    },
+    {
+        "co":"MTR_BUS",
+        "route":"K66A",
+        "bound":"O",
+        "stopSeq":"6",
+        "stop":"K66A-U060",
+        "lat":"22.4430617",
+        "long":"114.0236577",
+        "name_tc":"安康路",
+        "name_en":"On Hong Road",
+        "referenceId":"K66A"
+    },
+    {
+        "co":"MTR_BUS",
+        "route":"K66A",
+        "bound":"O",
+        "stopSeq":"7",
+        "stop":"K66A-U070",
+        "lat":"22.44297",
+        "long":"114.027754",
+        "name_tc":"元朗商業中心",
+        "name_en":"Yuen Long Commercial Centre",
+        "referenceId":"K66A"
+    },
+    {
+        "co":"MTR_BUS",
+        "route":"K66A",
+        "bound":"O",
+        "stopSeq":"8",
+        "stop":"K66A-U080",
+        "lat":"22.441204",
+        "long":"114.0294022",
+        "name_tc":"富達廣場",
+        "name_en":"Manhattan Plaza",
+        "referenceId":"K66A"
+    },
+    {
+        "co":"MTR_BUS",
+        "route":"K66A",
+        "bound":"O",
+        "stopSeq":"9",
+        "stop":"K66A-U090",
+        "lat":"22.436903",
+        "long":"114.029411",
+        "name_tc":"蝶翠峰",
+        "name_en":"Sereno Verde",
+        "referenceId":"K66A"
+    },
+    {
+        "co":"MTR_BUS",
+        "route":"K66A",
+        "bound":"O",
+        "stopSeq":"10",
+        "stop":"K66A-U100",
+        "lat":"22.435406",
+        "long":"114.0287683",
+        "name_tc":"禮修村",
+        "name_en":"Fraser Village",
+        "referenceId":"K66A"
+    },
+    {
+        "co":"MTR_BUS",
+        "route":"K66A",
+        "bound":"O",
+        "stopSeq":"11",
+        "stop":"K66A-U110",
+        "lat":"22.4336969",
+        "long":"114.0285876",
+        "name_tc":"深涌村",
+        "name_en":"Sham Chung Tsuen",
+        "referenceId":"K66A"
+    },
+    {
+        "co":"MTR_BUS",
+        "route":"K66A",
+        "bound":"O",
+        "stopSeq":"12",
+        "stop":"K66A-U120",
+        "lat":"22.4324003",
+        "long":"114.0285171",
+        "name_tc":"羅家園",
+        "name_en":"Law Ka Yuen",
+        "referenceId":"K66A"
+    },
+    {
+        "co":"MTR_BUS",
+        "route":"K66A",
+        "bound":"O",
+        "stopSeq":"13",
+        "stop":"K66A-U130",
+        "lat":"22.4297891",
+        "long":"114.0286105",
+        "name_tc":"崇正公立學校",
+        "name_en":"Shung Ching School",
+        "referenceId":"K66A"
+    },
+    {
+        "co":"MTR_BUS",
+        "route":"K66A",
+        "bound":"O",
+        "stopSeq":"14",
+        "stop":"K66A-U140",
+        "lat":"22.4273956",
+        "long":"114.0295088",
+        "name_tc":"崇正菜站",
+        "name_en":"Shung Ching Vegetable Market",
+        "referenceId":"K66A"
+    },
+    {
+        "co":"MTR_BUS",
+        "route":"K66A",
+        "bound":"O",
+        "stopSeq":"15",
+        "stop":"K66A-U150",
+        "lat":"22.4256228",
+        "long":"114.0312735",
+        "name_tc":"老圍",
+        "name_en":"Lo Wai",
+        "referenceId":"K66A"
+    },
+    {
+        "co":"MTR_BUS",
+        "route":"K66A",
+        "bound":"O",
+        "stopSeq":"16",
+        "stop":"K66A-U160",
+        "lat":"22.423563",
+        "long":"114.0321846",
+        "name_tc":"振華花園",
+        "name_en":"Chun Wah Villas",
+        "referenceId":"K66A"
+    },
+    {
+        "co":"MTR_BUS",
+        "route":"K66A",
+        "bound":"O",
+        "stopSeq":"17",
+        "stop":"K66A-U170",
+        "lat":"22.4226552",
+        "long":"114.0308948",
+        "name_tc":"南坑排",
+        "name_en":"Nam Hang Pai",
+        "referenceId":"K66A"
+    },
+    {
+        "co":"MTR_BUS",
+        "route":"K66A",
+        "bound":"O",
+        "stopSeq":"18",
+        "stop":"K66A-U180",
+        "lat":"22.4224766",
+        "long":"114.0298802",
+        "name_tc":"水蕉新村",
+        "name_en":"Shui Chiu San Tsuen",
+        "referenceId":"K66A"
+    },
+    {
+        "co":"MTR_BUS",
+        "route":"K66A",
+        "bound":"O",
+        "stopSeq":"19",
+        "stop":"K66A-U190",
+        "lat":"22.4219392",
+        "long":"114.0282615",
+        "name_tc":"華苑",
+        "name_en":"Wah Yuen",
+        "referenceId":"K66A"
+    },
+    {
+        "co":"MTR_BUS",
+        "route":"K66A",
+        "bound":"O",
+        "stopSeq":"20",
+        "stop":"K66A-U200",
+        "lat":"22.4183658",
+        "long":"114.0256553",
+        "name_tc":"大棠迴旋處",
+        "name_en":"Tai Tong Roundabout",
+        "referenceId":"K66A"
+    },
+    {
+        "co":"MTR_BUS",
+        "route":"K66A",
+        "bound":"O",
+        "stopSeq":"21",
+        "stop":"K66A-U205",
+        "lat":"22.4135439",
+        "long":"114.0277212",
+        "name_tc":"大棠山道",
+        "name_en":"Tai Tong Shan Road",
+        "referenceId":"K66A"
+    },
+    {
+        "co":"MTR_BUS",
+        "route":"K66A",
+        "bound":"I",
+        "stopSeq":"1",
+        "stop":"K66A-D025",
+        "lat":"22.4135439",
+        "long":"114.0277212",
+        "name_tc":"大棠山道",
+        "name_en":"Tai Tong Shan Road",
+        "referenceId":"K66A"
+    },
+    {
+        "co":"MTR_BUS",
+        "route":"K66A",
+        "bound":"I",
+        "stopSeq":"2",
+        "stop":"K66A-D030",
+        "lat":"22.418334",
+        "long":"114.02484",
+        "name_tc":"大棠迴旋處",
+        "name_en":"Tai Tong Roundabout",
+        "referenceId":"K66A"
+    },
+    {
+        "co":"MTR_BUS",
+        "route":"K66A",
+        "bound":"I",
+        "stopSeq":"3",
+        "stop":"K66A-D040",
+        "lat":"22.4220752",
+        "long":"114.0283849",
+        "name_tc":"華苑",
+        "name_en":"Wah Yuen",
+        "referenceId":"K66A"
+    },
+    {
+        "co":"MTR_BUS",
+        "route":"K66A",
+        "bound":"I",
+        "stopSeq":"4",
+        "stop":"K66A-D050",
+        "lat":"22.4225367",
+        "long":"114.0299286",
+        "name_tc":"水蕉新村",
+        "name_en":"Shui Chiu San Tsuen",
+        "referenceId":"K66A"
+    },
+    {
+        "co":"MTR_BUS",
+        "route":"K66A",
+        "bound":"I",
+        "stopSeq":"5",
+        "stop":"K66A-D060",
+        "lat":"22.4227084",
+        "long":"114.0310276",
+        "name_tc":"南坑排",
+        "name_en":"Nam Hang Pai",
+        "referenceId":"K66A"
+    },
+    {
+        "co":"MTR_BUS",
+        "route":"K66A",
+        "bound":"I",
+        "stopSeq":"6",
+        "stop":"K66A-D070",
+        "lat":"22.4241821",
+        "long":"114.0322333",
+        "name_tc":"南坑村",
+        "name_en":"Nam Hang Tsuen",
+        "referenceId":"K66A"
+    },
+    {
+        "co":"MTR_BUS",
+        "route":"K66A",
+        "bound":"I",
+        "stopSeq":"7",
+        "stop":"K66A-D080",
+        "lat":"22.425711",
+        "long":"114.0311155",
+        "name_tc":"紅棗田村",
+        "name_en":"Hung Tso Tin Tsuen",
+        "referenceId":"K66A"
+    },
+    {
+        "co":"MTR_BUS",
+        "route":"K66A",
+        "bound":"I",
+        "stopSeq":"8",
+        "stop":"K66A-D090",
+        "lat":"22.4275163",
+        "long":"114.0293547",
+        "name_tc":"普盛圍",
+        "name_en":"Po Shing Wai",
+        "referenceId":"K66A"
+    },
+    {
+        "co":"MTR_BUS",
+        "route":"K66A",
+        "bound":"I",
+        "stopSeq":"9",
+        "stop":"K66A-D100",
+        "lat":"22.4299392",
+        "long":"114.0285687",
+        "name_tc":"崇正公立學校",
+        "name_en":"Shung Ching School",
+        "referenceId":"K66A"
+    },
+    {
+        "co":"MTR_BUS",
+        "route":"K66A",
+        "bound":"I",
+        "stopSeq":"10",
+        "stop":"K66A-D110",
+        "lat":"22.4321724",
+        "long":"114.0284926",
+        "name_tc":"羅家園",
+        "name_en":"Law Ka Yuen",
+        "referenceId":"K66A"
+    },
+    {
+        "co":"MTR_BUS",
+        "route":"K66A",
+        "bound":"I",
+        "stopSeq":"11",
+        "stop":"K66A-D120",
+        "lat":"22.4337717",
+        "long":"114.0285624",
+        "name_tc":"深涌村",
+        "name_en":"Sham Chung Tsuen",
+        "referenceId":"K66A"
+    },
+    {
+        "co":"MTR_BUS",
+        "route":"K66A",
+        "bound":"I",
+        "stopSeq":"12",
+        "stop":"K66A-D130",
+        "lat":"22.4354308",
+        "long":"114.0287164",
+        "name_tc":"禮修村",
+        "name_en":"Fraser Village",
+        "referenceId":"K66A"
+    },
+    {
+        "co":"MTR_BUS",
+        "route":"K66A",
+        "bound":"I",
+        "stopSeq":"13",
+        "stop":"K66A-D140",
+        "lat":"22.4372405",
+        "long":"114.0295783",
+        "name_tc":"蝶翠峰",
+        "name_en":"Sereno Verde",
+        "referenceId":"K66A"
+    },
+    {
+        "co":"MTR_BUS",
+        "route":"K66A",
+        "bound":"I",
+        "stopSeq":"14",
+        "stop":"K66A-D150",
+        "lat":"22.4383688",
+        "long":"114.0294482",
+        "name_tc":"恆香製餅廠",
+        "name_en":"Hang Heung Cake Shop",
+        "referenceId":"K66A"
+    },
+    {
+        "co":"MTR_BUS",
+        "route":"K66A",
+        "bound":"I",
+        "stopSeq":"15",
+        "stop":"K66A-D160",
+        "lat":"22.4411943",
+        "long":"114.0293385",
+        "name_tc":"富達廣場",
+        "name_en":"Manhattan Plaza",
+        "referenceId":"K66A"
+    },
+    {
+        "co":"MTR_BUS",
+        "route":"K66A",
+        "bound":"I",
+        "stopSeq":"16",
+        "stop":"K66A-D170",
+        "lat":"22.442982",
+        "long":"114.0278032",
+        "name_tc":"千色廣場",
+        "name_en":"Citi Mall",
+        "referenceId":"K66A"
+    },
+    {
+        "co":"MTR_BUS",
+        "route":"K66A",
+        "bound":"I",
+        "stopSeq":"17",
+        "stop":"K66A-D180",
+        "lat":"22.4430257",
+        "long":"114.0230108",
+        "name_tc":"安康路",
+        "name_en":"On Hong Road",
+        "referenceId":"K66A"
+    },
+    {
+        "co":"MTR_BUS",
+        "route":"K66A",
+        "bound":"I",
+        "stopSeq":"18",
+        "stop":"K66A-D190",
+        "lat":"22.4436208",
+        "long":"114.0222338",
+        "name_tc":"元朗大會堂",
+        "name_en":"Yuen Long Town Hall",
+        "referenceId":"K66A"
+    },
+    {
+        "co":"MTR_BUS",
+        "route":"K66A",
+        "bound":"I",
+        "stopSeq":"19",
+        "stop":"K66A-D200",
+        "lat":"22.4461394",
+        "long":"114.0213445",
+        "name_tc":"水邊圍邨康水樓",
+        "name_en":"Hong Shui House, Shui Pin Wai Estate",
+        "referenceId":"K66A"
+    },
+    {
+        "co":"MTR_BUS",
+        "route":"K66A",
+        "bound":"I",
+        "stopSeq":"20",
+        "stop":"K66A-D210",
+        "lat":"22.4478515",
+        "long":"114.0227269",
+        "name_tc":"朗屏邨悅屏樓",
+        "name_en":"Yuet Ping House, Long Ping Estate",
+        "referenceId":"K66A"
+    },
+    {
+        "co":"MTR_BUS",
+        "route":"K66A",
+        "bound":"I",
+        "stopSeq":"21",
+        "stop":"K66A-D220",
+        "lat":"22.449515",
+        "long":"114.025532",
+        "name_tc":"惠州學校",
+        "name_en":"Wai Chow School",
+        "referenceId":"K66A"
+    },
+    {
+        "co":"MTR_BUS",
+        "route":"K66A",
+        "bound":"I",
+        "stopSeq":"22",
+        "stop":"K66A-D230",
+        "lat":"22.451414",
+        "long":"114.025334",
+        "name_tc":"朗屏邨珠屏樓",
+        "name_en":"Chu Ping House, Long Ping Estate",
+        "referenceId":"K66A"
+    },
+    {
+        "co":"MTR_BUS",
+        "route":"K66A",
+        "bound":"I",
+        "stopSeq":"23",
+        "stop":"K66A-D240",
+        "lat":"22.4507812",
+        "long":"114.0229286",
+        "name_tc":"朗屏",
+        "name_en":"Long Ping",
+        "referenceId":"K66A"
     }
 ]

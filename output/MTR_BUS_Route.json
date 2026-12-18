@@ -1014,57 +1014,6 @@
     },
     {
         "co":"MTR_BUS",
-        "service_type":"2",
-        "route":"506",
-        "bound":"O",
-        "orig_tc":"富健花園",
-        "dest_tc":"屯門站",
-        "orig_en":"Glorious Garden",
-        "dest_en":"Tuen Mun Station",
-        "stops":[
-            "506-U045",
-            "506-U050",
-            "506-U060",
-            "506-U070",
-            "506-U075"
-        ],
-        "fullFare":"5.1",
-        "journeyTime":"7",
-        "gtfsRouteKey":[
-            [
-                "LRTFeeder",
-                "8422",
-                "1"
-            ]
-        ],
-        "freq":[
-            {
-                "287":[
-                    "0640",
-                    "0700",
-                    "0712",
-                    "0724",
-                    "0736",
-                    "0748",
-                    "0800",
-                    "0812"
-                ]
-            }
-        ],
-        "sectionFare":[
-            [
-                {
-                    "range":[
-                        1,
-                        5
-                    ],
-                    "price":5.1
-                }
-            ]
-        ]
-    },
-    {
-        "co":"MTR_BUS",
         "service_type":"1",
         "route":"K12",
         "bound":"O",
@@ -2718,87 +2667,6 @@
     },
     {
         "co":"MTR_BUS",
-        "service_type":"2",
-        "route":"K51",
-        "bound":"O",
-        "orig_tc":"富泰",
-        "dest_tc":"兆康站",
-        "orig_en":"Fu Tai",
-        "dest_en":"Siu Hong Station",
-        "stops":[
-            "K51-U010",
-            "K51-U020",
-            "K51-U030",
-            "K51-U040",
-            "K51-U050"
-        ],
-        "fullFare":"5.1",
-        "journeyTime":"5",
-        "gtfsRouteKey":[
-            [
-                "LRTFeeder",
-                "1000657",
-                "1"
-            ]
-        ],
-        "freq":[
-            {
-                "287":[
-                    "06:10:00|06:30:00|1200",
-                    "06:30:00|06:55:00|1500",
-                    "06:55:00|07:15:00|1200",
-                    "07:15:00|07:40:00|1500",
-                    "07:40:00|08:00:00|1200",
-                    "08:00:00|08:25:00|1500",
-                    "08:25:00|08:45:00|1200",
-                    "08:45:00|09:10:00|1500"
-                ],
-                "288":[
-                    "06:50:00|07:10:00|1200",
-                    "07:10:00|07:35:00|1500",
-                    "07:35:00|07:55:00|1200",
-                    "07:55:00|08:20:00|1500",
-                    "08:20:00|08:40:00|1200",
-                    "08:40:00|09:05:00|1500",
-                    "09:05:00|09:25:00|1200",
-                    "09:25:00|09:35:00|1500"
-                ]
-            }
-        ],
-        "sectionFare":[
-            [
-                {
-                    "range":[
-                        1,
-                        5
-                    ],
-                    "price":5.1
-                }
-            ]
-        ]
-    },
-    {
-        "co":"MTR_BUS",
-        "service_type":"3",
-        "route":"K51",
-        "bound":"O",
-        "orig_tc":"兆康站",
-        "dest_tc":"富泰",
-        "orig_en":"Siu Hong Station",
-        "dest_en":"Fu Tai",
-        "stops":[
-            "K51-D250",
-            "K51-D260",
-            "K51-D270",
-            "K51-D280",
-            "K51-D290"
-        ],
-        "gtfsRouteKey":[],
-        "freq":[],
-        "sectionFare":[]
-    },
-    {
-        "co":"MTR_BUS",
         "service_type":"1",
         "route":"K52",
         "bound":"O",
@@ -3214,39 +3082,6 @@
                 }
             ]
         ]
-    },
-    {
-        "co":"MTR_BUS",
-        "service_type":"2",
-        "route":"K52",
-        "bound":"O",
-        "orig_tc":"輕鐵屯門站",
-        "dest_tc":"龍鼓灘",
-        "orig_en":"LR Tuen Mun Stop",
-        "dest_en":"Lung Kwu Tan",
-        "stops":[
-            "K52-nU140",
-            "K52-nU150",
-            "K52-nU160",
-            "K52-nU170",
-            "K52-nU180",
-            "K52-nU190",
-            "K52-nU200",
-            "K52-nU210",
-            "K52-nU220",
-            "K52-nU230",
-            "K52-nU240",
-            "K52-nU250",
-            "K52-nU260",
-            "K52-nU270",
-            "K52-nU280",
-            "K52-nU290",
-            "K52-nU300",
-            "K52-nU310"
-        ],
-        "gtfsRouteKey":[],
-        "freq":[],
-        "sectionFare":[]
     },
     {
         "co":"MTR_BUS",
@@ -5683,35 +5518,35 @@
     },
     {
         "co":"MTR_BUS",
-        "service_type":"2",
-        "route":"K66",
+        "service_type":"1",
+        "route":"K66A",
         "bound":"O",
-        "orig_tc":"大棠黃泥墩村",
-        "dest_tc":"朗屏邨悅屏樓 ",
-        "orig_en":"Tai Tong Wong Nai Tun Tsuen",
-        "dest_en":"Yuet Ping House, Long Ping Estate ",
+        "orig_tc":"朗屏",
+        "dest_tc":"大棠山道",
+        "orig_en":"Long Ping",
+        "dest_en":"Tai Tong Shan Road",
         "stops":[
-            "K66-D010",
-            "K66-D020",
-            "K66-D030",
-            "K66-D040",
-            "K66-D050",
-            "K66-D060",
-            "K66-D070",
-            "K66-D080",
-            "K66-D090",
-            "K66-D100",
-            "K66-D110",
-            "K66-D120",
-            "K66-D130",
-            "K66-D140",
-            "K66-D150",
-            "K66-D160",
-            "K66-D170",
-            "K66-D180",
-            "K66-D190",
-            "K66-D200",
-            "K66-D210"
+            "K66A-U010",
+            "K66A-U020",
+            "K66A-U030",
+            "K66A-U040",
+            "K66A-U050",
+            "K66A-U060",
+            "K66A-U070",
+            "K66A-U080",
+            "K66A-U090",
+            "K66A-U100",
+            "K66A-U110",
+            "K66A-U120",
+            "K66A-U130",
+            "K66A-U140",
+            "K66A-U150",
+            "K66A-U160",
+            "K66A-U170",
+            "K66A-U180",
+            "K66A-U190",
+            "K66A-U200",
+            "K66A-U205"
         ],
         "gtfsRouteKey":[],
         "freq":[],
@@ -5719,90 +5554,37 @@
     },
     {
         "co":"MTR_BUS",
-        "service_type":"3",
-        "route":"K66",
-        "bound":"O",
-        "orig_tc":"大棠黃泥墩村",
-        "dest_tc":"安康路",
-        "orig_en":"Tai Tong Wong Nai Tun Tsuen",
-        "dest_en":"On Hong Road",
-        "stops":[
-            "K66-D010",
-            "K66-D020",
-            "K66-D030",
-            "K66-D040",
-            "K66-D050",
-            "K66-D060",
-            "K66-D070",
-            "K66-D080",
-            "K66-D090",
-            "K66-D100",
-            "K66-D110",
-            "K66-D120",
-            "K66-D130",
-            "K66-D140",
-            "K66-D150",
-            "K66-D160",
-            "K66-D170",
-            "K66-D180"
-        ],
-        "fullFare":"5.1",
-        "journeyTime":"21",
-        "gtfsRouteKey":[
-            [
-                "LRTFeeder",
-                "1000659",
-                "1"
-            ]
-        ],
-        "freq":[
-            {
-                "287":[
-                    "06:35:00|06:50:00|900"
-                ]
-            }
-        ],
-        "sectionFare":[
-            [
-                {
-                    "range":[
-                        1,
-                        18
-                    ],
-                    "price":5.1
-                }
-            ]
-        ]
-    },
-    {
-        "co":"MTR_BUS",
-        "service_type":"4",
-        "route":"K66",
-        "bound":"O",
-        "orig_tc":"南坑排",
+        "service_type":"1",
+        "route":"K66A",
+        "bound":"I",
+        "orig_tc":"大棠山道",
         "dest_tc":"朗屏",
-        "orig_en":"Nam Hang Pai",
+        "orig_en":"Tai Tong Shan Road",
         "dest_en":"Long Ping",
         "stops":[
-            "K66-D060",
-            "K66-D070",
-            "K66-D080",
-            "K66-D090",
-            "K66-D100",
-            "K66-D110",
-            "K66-D120",
-            "K66-D130",
-            "K66-D140",
-            "K66-D150",
-            "K66-D160",
-            "K66-D170",
-            "K66-D180",
-            "K66-D190",
-            "K66-D200",
-            "K66-D210",
-            "K66-D220",
-            "K66-D230",
-            "K66-D240"
+            "K66A-D025",
+            "K66A-D030",
+            "K66A-D040",
+            "K66A-D050",
+            "K66A-D060",
+            "K66A-D070",
+            "K66A-D080",
+            "K66A-D090",
+            "K66A-D100",
+            "K66A-D110",
+            "K66A-D120",
+            "K66A-D130",
+            "K66A-D140",
+            "K66A-D150",
+            "K66A-D160",
+            "K66A-D170",
+            "K66A-D180",
+            "K66A-D190",
+            "K66A-D200",
+            "K66A-D210",
+            "K66A-D220",
+            "K66A-D230",
+            "K66A-D240"
         ],
         "gtfsRouteKey":[],
         "freq":[],
@@ -6012,182 +5794,6 @@
                     "range":[
                         1,
                         38
-                    ],
-                    "price":5.1
-                }
-            ]
-        ]
-    },
-    {
-        "co":"MTR_BUS",
-        "service_type":"2",
-        "route":"K68",
-        "bound":"O",
-        "orig_tc":"銀田花園",
-        "dest_tc":"元朗工業邨",
-        "orig_en":"Silver Field Garden",
-        "dest_en":"Yuen Long Industrial Estate",
-        "stops":[
-            "K68-U160",
-            "K68-U170",
-            "K68-D010",
-            "K68-D020",
-            "K68-D030",
-            "K68-D040",
-            "K68-D050",
-            "K68-D060",
-            "K68-D070",
-            "K68-D080",
-            "K68-D090",
-            "K68-D100",
-            "K68-D110",
-            "K68-D120",
-            "K68-D130",
-            "K68-D140",
-            "K68-D150",
-            "K68-D160",
-            "K68-D170",
-            "K68-D180",
-            "K68-D190",
-            "K68-D200",
-            "K68-U011"
-        ],
-        "fullFare":"5.1",
-        "journeyTime":"29",
-        "gtfsRouteKey":[
-            [
-                "LRTFeeder",
-                "1000660",
-                "1"
-            ]
-        ],
-        "freq":[
-            {
-                "287":[
-                    "0610"
-                ]
-            }
-        ],
-        "sectionFare":[
-            [
-                {
-                    "range":[
-                        1,
-                        23
-                    ],
-                    "price":5.1
-                }
-            ]
-        ]
-    },
-    {
-        "co":"MTR_BUS",
-        "service_type":"3",
-        "route":"K68",
-        "bound":"O",
-        "orig_tc":"元朗廣場",
-        "dest_tc":"元朗工業邨",
-        "orig_en":"Yuen Long Plaza",
-        "dest_en":"Yuen Long Industrial Estate",
-        "stops":[
-            "K68-D070",
-            "K68-D080",
-            "K68-D090",
-            "K68-D100",
-            "K68-D110",
-            "K68-D120",
-            "K68-D130",
-            "K68-D140",
-            "K68-D150",
-            "K68-D160",
-            "K68-D170",
-            "K68-D180",
-            "K68-D190",
-            "K68-D200",
-            "K68-U011"
-        ],
-        "gtfsRouteKey":[],
-        "freq":[],
-        "sectionFare":[]
-    },
-    {
-        "co":"MTR_BUS",
-        "service_type":"4",
-        "route":"K68",
-        "bound":"O",
-        "orig_tc":"大橋村",
-        "dest_tc":"元朗工業邨",
-        "orig_en":"Tai Kiu Tsuen",
-        "dest_en":"Yuen Long Industrial Estate",
-        "stops":[
-            "K68-D090",
-            "K68-D100",
-            "K68-D110",
-            "K68-D120",
-            "K68-D130",
-            "K68-D140",
-            "K68-D150",
-            "K68-D160",
-            "K68-D170",
-            "K68-D180",
-            "K68-D190",
-            "K68-D200",
-            "K68-U011"
-        ],
-        "gtfsRouteKey":[],
-        "freq":[],
-        "sectionFare":[]
-    },
-    {
-        "co":"MTR_BUS",
-        "service_type":"5",
-        "route":"K68",
-        "bound":"O",
-        "orig_tc":"元朗工業邨",
-        "dest_tc":"大橋村",
-        "orig_en":"Yuen Long Industrial Estate",
-        "dest_en":"Tai Kiu Tsuen",
-        "stops":[
-            "K68-U010",
-            "K68-U020",
-            "K68-U030",
-            "K68-U040",
-            "K68-U050",
-            "K68-U060",
-            "K68-U070",
-            "K68-U080",
-            "K68-U090",
-            "K68-U100",
-            "K68-U110",
-            "K68-D090"
-        ],
-        "fullFare":"5.1",
-        "journeyTime":"16",
-        "gtfsRouteKey":[
-            [
-                "LRTFeeder",
-                "1000661",
-                "1"
-            ]
-        ],
-        "freq":[
-            {
-                "287":[
-                    "1655",
-                    "1705",
-                    "1718",
-                    "1732",
-                    "1750",
-                    "1810"
-                ]
-            }
-        ],
-        "sectionFare":[
-            [
-                {
-                    "range":[
-                        1,
-                        12
                     ],
                     "price":5.1
                 }
@@ -7114,102 +6720,6 @@
     },
     {
         "co":"MTR_BUS",
-        "service_type":"2",
-        "route":"K73",
-        "bound":"O",
-        "orig_tc":"天恩",
-        "dest_tc":"元朗西",
-        "orig_en":"Tin Yan",
-        "dest_en":"Yuen Long West",
-        "stops":[
-            "K73-U025",
-            "K73-U045",
-            "K73-U060",
-            "K73-U070",
-            "K73-U080",
-            "K73-U090",
-            "K73-U100",
-            "K73-U110",
-            "K73-U120"
-        ],
-        "fullFare":"5.1",
-        "journeyTime":"25",
-        "gtfsRouteKey":[
-            [
-                "LRTFeeder",
-                "8421",
-                "1"
-            ]
-        ],
-        "freq":[
-            {
-                "287":[
-                    "07:00:00|07:45:00|2700"
-                ]
-            }
-        ],
-        "sectionFare":[
-            [
-                {
-                    "range":[
-                        1,
-                        9
-                    ],
-                    "price":5.1
-                }
-            ]
-        ]
-    },
-    {
-        "co":"MTR_BUS",
-        "service_type":"3",
-        "route":"K73",
-        "bound":"O",
-        "orig_tc":"香港青年協會李兆基書院",
-        "dest_tc":"元朗西",
-        "orig_en":"HKFYG Lee Shau Kee College",
-        "dest_en":"Yuen Long West",
-        "stops":[
-            "K73-U050",
-            "K73-U060",
-            "K73-U070",
-            "K73-U080",
-            "K73-U090",
-            "K73-U100",
-            "K73-U110",
-            "K73-U120"
-        ],
-        "fullFare":"5.1",
-        "journeyTime":"26",
-        "gtfsRouteKey":[
-            [
-                "LRTFeeder",
-                "1880",
-                "1"
-            ]
-        ],
-        "freq":[
-            {
-                "287":[
-                    "0720",
-                    "0757"
-                ]
-            }
-        ],
-        "sectionFare":[
-            [
-                {
-                    "range":[
-                        1,
-                        8
-                    ],
-                    "price":5.1
-                }
-            ]
-        ]
-    },
-    {
-        "co":"MTR_BUS",
         "service_type":"1",
         "route":"K74",
         "bound":"O",
@@ -7658,93 +7168,6 @@
                 }
             ]
         ]
-    },
-    {
-        "co":"MTR_BUS",
-        "service_type":"1",
-        "route":"K75S",
-        "bound":"O",
-        "orig_tc":"洪水橋巴士廠",
-        "dest_tc":"天水圍站",
-        "orig_en":"Hung Shui Kiu Bus Depot",
-        "dest_en":"Tin Shui Wai Station",
-        "stops":[
-            "K75S-U040",
-            "K75S-D010",
-            "K75S-D020",
-            "K75S-D030",
-            "K75S-U011"
-        ],
-        "fullFare":"5.1",
-        "journeyTime":"4",
-        "gtfsRouteKey":[
-            [
-                "LRTFeeder",
-                "1870",
-                "1"
-            ]
-        ],
-        "freq":[
-            {
-                "287":[
-                    "07:00:00|07:12:00|720",
-                    "07:12:00|07:27:00|900",
-                    "07:27:00|07:39:00|720",
-                    "07:39:00|07:54:00|900",
-                    "07:54:00|08:06:00|720",
-                    "08:06:00|08:21:00|900",
-                    "08:21:00|08:33:00|720",
-                    "08:33:00|08:48:00|900",
-                    "08:48:00|09:00:00|720",
-                    "17:30:00|17:42:00|720",
-                    "17:42:00|17:57:00|900",
-                    "17:57:00|18:09:00|720",
-                    "18:09:00|18:24:00|900",
-                    "18:24:00|18:36:00|720",
-                    "18:36:00|18:51:00|900",
-                    "18:51:00|19:03:00|720",
-                    "19:03:00|19:18:00|900",
-                    "19:18:00|19:30:00|720",
-                    "19:30:00|19:45:00|900",
-                    "19:45:00|19:57:00|720",
-                    "19:57:00|20:00:00|900"
-                ]
-            }
-        ],
-        "sectionFare":[
-            [
-                {
-                    "range":[
-                        1,
-                        8
-                    ],
-                    "price":5.1
-                }
-            ]
-        ]
-    },
-    {
-        "co":"MTR_BUS",
-        "service_type":"1",
-        "route":"K75P",
-        "bound":"O",
-        "orig_tc":"洪水橋巴士廠",
-        "dest_tc":"天瑞",
-        "orig_en":"Hung Shui Kiu Bus Depot",
-        "dest_en":"Tin Shui",
-        "stops":[
-            "K75P-D020",
-            "K75P-D030",
-            "K75P-D040",
-            "K75P-D050",
-            "K75P-D060",
-            "K75P-D070",
-            "K75P-D080",
-            "K75P-U011"
-        ],
-        "gtfsRouteKey":[],
-        "freq":[],
-        "sectionFare":[]
     },
     {
         "co":"MTR_BUS",
