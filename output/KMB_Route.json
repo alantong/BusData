@@ -17808,7 +17808,7 @@
             "68DF2B78CD2B9C76"
         ],
         "fullFare":"9.0",
-        "journeyTime":"54",
+        "journeyTime":"50",
         "gtfsRouteKey":[
             [
                 "KMB",
@@ -17875,18 +17875,18 @@
             "7EFC43457A826032"
         ],
         "fullFare":"9.0",
-        "journeyTime":"54",
+        "journeyTime":"50",
         "gtfsRouteKey":[
             [
                 "KMB",
                 "8264",
-                "2"
+                "1"
             ]
         ],
         "freq":[
             {
                 "287":[
-                    "18:00:00|18:30:00|1800"
+                    "07:50:00|08:50:00|1200"
                 ]
             }
         ],
@@ -17895,23 +17895,16 @@
                 {
                     "range":[
                         1,
-                        19
+                        21
                     ],
                     "price":9.0
                 },
                 {
                     "range":[
-                        10,
-                        19
+                        13,
+                        21
                     ],
-                    "price":6.5
-                },
-                {
-                    "range":[
-                        17,
-                        19
-                    ],
-                    "price":4.8
+                    "price":5.8
                 }
             ]
         ]
@@ -43112,7 +43105,7 @@
             "D876A83244ECB838"
         ],
         "fullFare":"4.9",
-        "journeyTime":"22",
+        "journeyTime":"21",
         "gtfsRouteKey":[
             [
                 "KMB",
@@ -43576,7 +43569,7 @@
             "E86A26B1A389C290"
         ],
         "fullFare":"5.8",
-        "journeyTime":"32",
+        "journeyTime":"34",
         "gtfsRouteKey":[
             [
                 "KMB",
@@ -43645,7 +43638,7 @@
             "A278B33099733DB5"
         ],
         "fullFare":"5.8",
-        "journeyTime":"32",
+        "journeyTime":"34",
         "gtfsRouteKey":[
             [
                 "KMB",
@@ -75139,8 +75132,8 @@
         "bound":"O",
         "service_type":"1",
         "orig_en":"Tuen Mun Road BBI",
-        "orig_tc":"屯門公路轉車站(屯門方向)",
-        "orig_sc":"屯门公路转车站(屯门方向)",
+        "orig_tc":"屯門公路轉車站",
+        "orig_sc":"屯门公路转车站",
         "dest_en":"So Kwun Wat (Circular)",
         "dest_tc":"掃管笏(循環線)",
         "dest_sc":"扫管笏(循环线)",
@@ -84428,11 +84421,11 @@
             "9170FC8FFFD12204",
             "D2C1DACCC74B69C5",
             "EBE1766B508217AF",
-            "EE775A73D626A46E",
-            "D417A444017171C6",
+            "4594DE819A18CA80",
+            "64ECC536B1725CBE",
             "D876A83244ECB838",
-            "9170FC8FFFD12204",
-            "D2C1DACCC74B69C5",
+            "F118B7D39DA9A9C3",
+            "945D74B7F76C0FAD",
             "11B894BF379B1BFC",
             "DE9F24A5FF5A89E9"
         ],
@@ -92646,7 +92639,7 @@
             "161CE3ED0256570F"
         ],
         "fullFare":"14.7",
-        "journeyTime":"82",
+        "journeyTime":"134",
         "gtfsRouteKey":[
             [
                 "KMB",
@@ -92667,21 +92660,21 @@
                 {
                     "range":[
                         1,
-                        23
+                        21
                     ],
                     "price":14.7
                 },
                 {
                     "range":[
-                        14,
-                        23
+                        11,
+                        21
                     ],
                     "price":0.0
                 },
                 {
                     "range":[
-                        15,
-                        23
+                        13,
+                        21
                     ],
                     "price":6.7
                 }
@@ -115106,9 +115099,9 @@
         "orig_en":"Lei Muk Shue",
         "orig_tc":"梨木樹",
         "orig_sc":"梨木树",
-        "dest_en":"Airport (Ground Transportation Centre)",
-        "dest_tc":"機場(地面運輸中心)",
-        "dest_sc":"机场(地面运输中心)",
+        "dest_en":"Airport and HZMB Control Point",
+        "dest_tc":"機場及港珠澳大橋",
+        "dest_sc":"机场及港珠澳大桥",
         "co":"KMB",
         "stops":[
             "419036314897BEEE",
@@ -115172,9 +115165,9 @@
         "orig_en":"Lei Muk Shue",
         "orig_tc":"梨木樹",
         "orig_sc":"梨木树",
-        "dest_en":"Airport (Ground Transportation Centre)",
-        "dest_tc":"機場(地面運輸中心)",
-        "dest_sc":"机场(地面运输中心)",
+        "dest_en":"Airport and HZMB Control Point",
+        "dest_tc":"機場及港珠澳大橋",
+        "dest_sc":"机场及港珠澳大桥",
         "co":"KMB",
         "stops":[
             "419036314897BEEE",
@@ -115235,9 +115228,9 @@
         "route":"A30",
         "bound":"I",
         "service_type":"1",
-        "orig_en":"Airport (Ground Transportation Centre)",
-        "orig_tc":"機場(地面運輸中心)",
-        "orig_sc":"机场(地面运输中心)",
+        "orig_en":"Airport and HZMB Control Point",
+        "orig_tc":"機場及港珠澳大橋",
+        "orig_sc":"机场及港珠澳大桥",
         "dest_en":"Lei Muk Shue",
         "dest_tc":"梨木樹",
         "dest_sc":"梨木树",
@@ -115310,9 +115303,9 @@
         "route":"A30",
         "bound":"I",
         "service_type":"2",
-        "orig_en":"Airport (Ground Transportation Centre)",
-        "orig_tc":"機場(地面運輸中心)",
-        "orig_sc":"机场(地面运输中心)",
+        "orig_en":"Airport and HZMB Control Point",
+        "orig_tc":"機場及港珠澳大橋",
+        "orig_sc":"机场及港珠澳大桥",
         "dest_en":"Lei Muk Shue",
         "dest_tc":"梨木樹",
         "dest_sc":"梨木树",
@@ -115387,9 +115380,9 @@
         "orig_en":"Tsuen Wan (Nina Tower)",
         "orig_tc":"荃灣(如心廣場)",
         "orig_sc":"荃湾(如心广场)",
-        "dest_en":"Airport (Ground Transportation Centre)",
-        "dest_tc":"機場(地面運輸中心)",
-        "dest_sc":"机场(地面运输中心)",
+        "dest_en":"Airport and HZMB Control Point",
+        "dest_tc":"機場及港珠澳大橋",
+        "dest_sc":"机场及港珠澳大桥",
         "co":"KMB",
         "stops":[
             "708870108A511AF7",
@@ -115452,9 +115445,9 @@
         "orig_en":"Tsuen Wan (Nina Tower)",
         "orig_tc":"荃灣(如心廣場)",
         "orig_sc":"荃湾(如心广场)",
-        "dest_en":"Airport (Ground Transportation Centre)",
-        "dest_tc":"機場(地面運輸中心)",
-        "dest_sc":"机场(地面运输中心)",
+        "dest_en":"Airport and HZMB Control Point",
+        "dest_tc":"機場及港珠澳大橋",
+        "dest_sc":"机场及港珠澳大桥",
         "co":"KMB",
         "stops":[
             "708870108A511AF7",
@@ -115513,9 +115506,9 @@
         "route":"A31",
         "bound":"I",
         "service_type":"1",
-        "orig_en":"Airport (Ground Transportation Centre)",
-        "orig_tc":"機場(地面運輸中心)",
-        "orig_sc":"机场(地面运输中心)",
+        "orig_en":"Airport and HZMB Control Point",
+        "orig_tc":"機場及港珠澳大橋",
+        "orig_sc":"机场及港珠澳大桥",
         "dest_en":"Tsuen Wan (Nina Tower)",
         "dest_tc":"荃灣(如心廣場)",
         "dest_sc":"荃湾(如心广场)",
@@ -115588,9 +115581,9 @@
         "route":"A31",
         "bound":"I",
         "service_type":"2",
-        "orig_en":"Airport (Ground Transportation Centre)",
-        "orig_tc":"機場(地面運輸中心)",
-        "orig_sc":"机场(地面运输中心)",
+        "orig_en":"Airport and HZMB Control Point",
+        "orig_tc":"機場及港珠澳大橋",
+        "orig_sc":"机场及港珠澳大桥",
         "dest_en":"Tsuen Wan (Nina Tower)",
         "dest_tc":"荃灣(如心廣場)",
         "dest_sc":"荃湾(如心广场)",
@@ -115660,9 +115653,9 @@
         "orig_en":"Kwai Chung Estate",
         "orig_tc":"葵涌邨",
         "orig_sc":"葵涌邨",
-        "dest_en":"Airport (Ground Transportation Centre)",
-        "dest_tc":"機場(地面運輸中心)",
-        "dest_sc":"机场(地面运输中心)",
+        "dest_en":"Airport and HZMB Control Point",
+        "dest_tc":"機場及港珠澳大橋",
+        "dest_sc":"机场及港珠澳大桥",
         "co":"KMB",
         "stops":[
             "DC825DF01C49316F",
@@ -115724,9 +115717,9 @@
         "route":"A32",
         "bound":"I",
         "service_type":"1",
-        "orig_en":"Airport (Ground Transportation Centre)",
-        "orig_tc":"機場(地面運輸中心)",
-        "orig_sc":"机场(地面运输中心)",
+        "orig_en":"Airport and HZMB Control Point",
+        "orig_tc":"機場及港珠澳大橋",
+        "orig_sc":"机场及港珠澳大桥",
         "dest_en":"Kwai Chung Estate",
         "dest_tc":"葵涌邨",
         "dest_sc":"葵涌邨",
@@ -115794,9 +115787,9 @@
         "route":"A32",
         "bound":"I",
         "service_type":"2",
-        "orig_en":"Airport (Ground Transportation Centre)",
-        "orig_tc":"機場(地面運輸中心)",
-        "orig_sc":"机场(地面运输中心)",
+        "orig_en":"Airport and HZMB Control Point",
+        "orig_tc":"機場及港珠澳大橋",
+        "orig_sc":"机场及港珠澳大桥",
         "dest_en":"Kwai Chung Estate",
         "dest_tc":"葵涌邨",
         "dest_sc":"葵涌邨",
@@ -115867,9 +115860,9 @@
         "orig_en":"Tuen Mun Road BBI",
         "orig_tc":"屯門公路轉車站",
         "orig_sc":"屯门公路转车站",
-        "dest_en":"Airport (Ground Transportation Centre)",
-        "dest_tc":"機場(地面運輸中心)",
-        "dest_sc":"机场(地面运输中心)",
+        "dest_en":"Airport and HZMB Control Point",
+        "dest_tc":"機場及港珠澳大橋",
+        "dest_sc":"机场及港珠澳大桥",
         "co":"KMB",
         "stops":[
             "64FC3B939BC09903",
@@ -115954,9 +115947,9 @@
         "orig_en":"Tuen Mun Road BBI",
         "orig_tc":"屯門公路轉車站",
         "orig_sc":"屯门公路转车站",
-        "dest_en":"Airport (Ground Transportation Centre)",
-        "dest_tc":"機場(地面運輸中心)",
-        "dest_sc":"机场(地面运输中心)",
+        "dest_en":"Airport and HZMB Control Point",
+        "dest_tc":"機場及港珠澳大橋",
+        "dest_sc":"机场及港珠澳大桥",
         "co":"KMB",
         "stops":[
             "64FC3B939BC09903",
@@ -116039,9 +116032,9 @@
         "route":"A33",
         "bound":"I",
         "service_type":"1",
-        "orig_en":"Airport (Ground Transportation Centre)",
-        "orig_tc":"機場(地面運輸中心)",
-        "orig_sc":"机场(地面运输中心)",
+        "orig_en":"Airport and HZMB Control Point",
+        "orig_tc":"機場及港珠澳大橋",
+        "orig_sc":"机场及港珠澳大桥",
         "dest_en":"Tuen Mun Road BBI",
         "dest_tc":"屯門公路轉車站",
         "dest_sc":"屯门公路转车站",
@@ -116127,9 +116120,9 @@
         "route":"A33",
         "bound":"I",
         "service_type":"3",
-        "orig_en":"Airport (Ground Transportation Centre)",
-        "orig_tc":"機場(地面運輸中心)",
-        "orig_sc":"机场(地面运输中心)",
+        "orig_en":"Airport and HZMB Control Point",
+        "orig_tc":"機場及港珠澳大橋",
+        "orig_sc":"机场及港珠澳大桥",
         "dest_en":"Tuen Mun Road BBI",
         "dest_tc":"屯門公路轉車站",
         "dest_sc":"屯门公路转车站",
@@ -116223,9 +116216,9 @@
         "orig_en":"Tuen Mun (Fu Tai Estate)",
         "orig_tc":"屯門(富泰邨)",
         "orig_sc":"屯门(富泰邨)",
-        "dest_en":"Airport (Ground Transportation Centre)",
-        "dest_tc":"機場(地面運輸中心)",
-        "dest_sc":"机场(地面运输中心)",
+        "dest_en":"Airport and HZMB Control Point",
+        "dest_tc":"機場及港珠澳大橋",
+        "dest_sc":"机场及港珠澳大桥",
         "co":"KMB",
         "stops":[
             "CBCE32D56C5263A9",
@@ -116294,9 +116287,9 @@
         "orig_en":"Tuen Mun (Fu Tai Estate)",
         "orig_tc":"屯門(富泰邨)",
         "orig_sc":"屯门(富泰邨)",
-        "dest_en":"Airport (Ground Transportation Centre)",
-        "dest_tc":"機場(地面運輸中心)",
-        "dest_sc":"机场(地面运输中心)",
+        "dest_en":"Airport and HZMB Control Point",
+        "dest_tc":"機場及港珠澳大橋",
+        "dest_sc":"机场及港珠澳大桥",
         "co":"KMB",
         "stops":[
             "CBCE32D56C5263A9",
@@ -116352,9 +116345,9 @@
         "route":"A33X",
         "bound":"I",
         "service_type":"1",
-        "orig_en":"Airport (Ground Transportation Centre)",
-        "orig_tc":"機場(地面運輸中心)",
-        "orig_sc":"机场(地面运输中心)",
+        "orig_en":"Airport and HZMB Control Point",
+        "orig_tc":"機場及港珠澳大橋",
+        "orig_sc":"机场及港珠澳大桥",
         "dest_en":"Tuen Mun (Fu Tai Estate)",
         "dest_tc":"屯門(富泰邨)",
         "dest_sc":"屯门(富泰邨)",
@@ -116500,9 +116493,9 @@
         "orig_en":"Hung Shui Kiu (Hung Yuen Road)",
         "orig_tc":"洪水橋(洪元路)",
         "orig_sc":"洪水桥(洪元路)",
-        "dest_en":"Airport (Ground Transportation Centre)",
-        "dest_tc":"機場(地面運輸中心)",
-        "dest_sc":"机场(地面运输中心)",
+        "dest_en":"Airport and HZMB Control Point",
+        "dest_tc":"機場及港珠澳大橋",
+        "dest_sc":"机场及港珠澳大桥",
         "co":"KMB",
         "stops":[
             "E24E05B38AA2D28E",
@@ -116581,9 +116574,9 @@
         "orig_en":"Siu Hong Road",
         "orig_tc":"兆康路",
         "orig_sc":"兆康路",
-        "dest_en":"Airport (Ground Transportation Centre)",
-        "dest_tc":"機場(地面運輸中心)",
-        "dest_sc":"机场(地面运输中心)",
+        "dest_en":"Airport and HZMB Control Point",
+        "dest_tc":"機場及港珠澳大橋",
+        "dest_sc":"机场及港珠澳大桥",
         "co":"KMB",
         "stops":[
             "229128E5EA86F3A2",
@@ -116646,9 +116639,9 @@
         "orig_en":"Hung Shui Kiu (Hung Yuen Road)",
         "orig_tc":"洪水橋(洪元路)",
         "orig_sc":"洪水桥(洪元路)",
-        "dest_en":"Airport (Ground Transportation Centre)",
-        "dest_tc":"機場(地面運輸中心)",
-        "dest_sc":"机场(地面运输中心)",
+        "dest_en":"Airport and HZMB Control Point",
+        "dest_tc":"機場及港珠澳大橋",
+        "dest_sc":"机场及港珠澳大桥",
         "co":"KMB",
         "stops":[
             "E24E05B38AA2D28E",
@@ -116728,9 +116721,9 @@
         "orig_en":"Siu Hong Road",
         "orig_tc":"兆康路",
         "orig_sc":"兆康路",
-        "dest_en":"Airport (Ground Transportation Centre)",
-        "dest_tc":"機場(地面運輸中心)",
-        "dest_sc":"机场(地面运输中心)",
+        "dest_en":"Airport and HZMB Control Point",
+        "dest_tc":"機場及港珠澳大橋",
+        "dest_sc":"机场及港珠澳大桥",
         "co":"KMB",
         "stops":[
             "229128E5EA86F3A2",
@@ -116791,9 +116784,9 @@
         "route":"A34",
         "bound":"I",
         "service_type":"1",
-        "orig_en":"Airport (Ground Transportation Centre)",
-        "orig_tc":"機場(地面運輸中心)",
-        "orig_sc":"机场(地面运输中心)",
+        "orig_en":"Airport and HZMB Control Point",
+        "orig_tc":"機場及港珠澳大橋",
+        "orig_sc":"机场及港珠澳大桥",
         "dest_en":"Hung Shui Kiu (Hung Yuen Road)",
         "dest_tc":"洪水橋(洪元路)",
         "dest_sc":"洪水桥(洪元路)",
@@ -116876,9 +116869,9 @@
         "route":"A34",
         "bound":"I",
         "service_type":"2",
-        "orig_en":"Airport (Ground Transportation Centre)",
-        "orig_tc":"機場(地面運輸中心)",
-        "orig_sc":"机场(地面运输中心)",
+        "orig_en":"Airport and HZMB Control Point",
+        "orig_tc":"機場及港珠澳大橋",
+        "orig_sc":"机场及港珠澳大桥",
         "dest_en":"Hung Shui Kiu (Hung Yuen Road)",
         "dest_tc":"洪水橋(洪元路)",
         "dest_sc":"洪水桥(洪元路)",
@@ -116962,9 +116955,9 @@
         "orig_en":"Kam Sheung Road Station",
         "orig_tc":"錦上路站",
         "orig_sc":"锦上路站",
-        "dest_en":"Airport (Ground Transportation Centre)",
-        "dest_tc":"機場(地面運輸中心)",
-        "dest_sc":"机场(地面运输中心)",
+        "dest_en":"Airport and HZMB Control Point",
+        "dest_tc":"機場及港珠澳大橋",
+        "dest_sc":"机场及港珠澳大桥",
         "co":"KMB",
         "stops":[
             "A7156FD2BD44D128",
@@ -117051,9 +117044,9 @@
         "orig_en":"Kam Sheung Road Station",
         "orig_tc":"錦上路站",
         "orig_sc":"锦上路站",
-        "dest_en":"Airport (Ground Transportation Centre)",
-        "dest_tc":"機場(地面運輸中心)",
-        "dest_sc":"机场(地面运输中心)",
+        "dest_en":"Airport and HZMB Control Point",
+        "dest_tc":"機場及港珠澳大橋",
+        "dest_sc":"机场及港珠澳大桥",
         "co":"KMB",
         "stops":[
             "A7156FD2BD44D128",
@@ -117123,9 +117116,9 @@
         "orig_en":"Kam Sheung Road Station",
         "orig_tc":"錦上路站",
         "orig_sc":"锦上路站",
-        "dest_en":"Airport (Ground Transportation Centre)",
-        "dest_tc":"機場(地面運輸中心)",
-        "dest_sc":"机场(地面运输中心)",
+        "dest_en":"Airport and HZMB Control Point",
+        "dest_tc":"機場及港珠澳大橋",
+        "dest_sc":"机场及港珠澳大桥",
         "co":"KMB",
         "stops":[
             "A7156FD2BD44D128",
@@ -117190,9 +117183,9 @@
         "route":"A36",
         "bound":"I",
         "service_type":"1",
-        "orig_en":"Airport (Ground Transportation Centre)",
-        "orig_tc":"機場(地面運輸中心)",
-        "orig_sc":"机场(地面运输中心)",
+        "orig_en":"Airport and HZMB Control Point",
+        "orig_tc":"機場及港珠澳大橋",
+        "orig_sc":"机场及港珠澳大桥",
         "dest_en":"Kam Sheung Road Station",
         "dest_tc":"錦上路站",
         "dest_sc":"锦上路站",
@@ -117282,9 +117275,9 @@
         "route":"A36",
         "bound":"I",
         "service_type":"3",
-        "orig_en":"Airport (Ground Transportation Centre)",
-        "orig_tc":"機場(地面運輸中心)",
-        "orig_sc":"机场(地面运输中心)",
+        "orig_en":"Airport and HZMB Control Point",
+        "orig_tc":"機場及港珠澳大橋",
+        "orig_sc":"机场及港珠澳大桥",
         "dest_en":"Kam Sheung Road Station",
         "dest_tc":"錦上路站",
         "dest_sc":"锦上路站",
@@ -117359,9 +117352,9 @@
         "orig_en":"Long Ping Station",
         "orig_tc":"朗屏站",
         "orig_sc":"朗屏站",
-        "dest_en":"Airport (Ground Transportation Centre)",
-        "dest_tc":"機場(地面運輸中心)",
-        "dest_sc":"机场(地面运输中心)",
+        "dest_en":"Airport and HZMB Control Point",
+        "dest_tc":"機場及港珠澳大橋",
+        "dest_sc":"机场及港珠澳大桥",
         "co":"KMB",
         "stops":[
             "334A391D9FD2C201",
@@ -117449,9 +117442,9 @@
         "orig_en":"Long Ping Station",
         "orig_tc":"朗屏站",
         "orig_sc":"朗屏站",
-        "dest_en":"Airport (Ground Transportation Centre)",
-        "dest_tc":"機場(地面運輸中心)",
-        "dest_sc":"机场(地面运输中心)",
+        "dest_en":"Airport and HZMB Control Point",
+        "dest_tc":"機場及港珠澳大橋",
+        "dest_sc":"机场及港珠澳大桥",
         "co":"KMB",
         "stops":[
             "334A391D9FD2C201",
@@ -117517,9 +117510,9 @@
         "route":"A37",
         "bound":"I",
         "service_type":"1",
-        "orig_en":"Airport (Ground Transportation Centre)",
-        "orig_tc":"機場(地面運輸中心)",
-        "orig_sc":"机场(地面运输中心)",
+        "orig_en":"Airport and HZMB Control Point",
+        "orig_tc":"機場及港珠澳大橋",
+        "orig_sc":"机场及港珠澳大桥",
         "dest_en":"Long Ping Station",
         "dest_tc":"朗屏站",
         "dest_sc":"朗屏站",
@@ -117604,9 +117597,9 @@
         "route":"A37",
         "bound":"I",
         "service_type":"2",
-        "orig_en":"Airport (Ground Transportation Centre)",
-        "orig_tc":"機場(地面運輸中心)",
-        "orig_sc":"机场(地面运输中心)",
+        "orig_en":"Airport and HZMB Control Point",
+        "orig_tc":"機場及港珠澳大橋",
+        "orig_sc":"机场及港珠澳大桥",
         "dest_en":"Long Ping Station",
         "dest_tc":"朗屏站",
         "dest_sc":"朗屏站",
@@ -117674,9 +117667,9 @@
         "orig_en":"Tsuen Wan (Allway Gardens)",
         "orig_tc":"荃灣(荃威花園)",
         "orig_sc":"荃湾(荃威花园)",
-        "dest_en":"Airport (Ground Transportation Centre)",
-        "dest_tc":"機場(地面運輸中心)",
-        "dest_sc":"机场(地面运输中心)",
+        "dest_en":"Airport and HZMB Control Point",
+        "dest_tc":"機場及港珠澳大橋",
+        "dest_sc":"机场及港珠澳大桥",
         "co":"KMB",
         "stops":[
             "6D12ACD9163EDD99",
@@ -117742,9 +117735,9 @@
         "route":"A38",
         "bound":"I",
         "service_type":"1",
-        "orig_en":"Airport (Ground Transportation Centre)",
-        "orig_tc":"機場(地面運輸中心)",
-        "orig_sc":"机场(地面运输中心)",
+        "orig_en":"Airport and HZMB Control Point",
+        "orig_tc":"機場及港珠澳大橋",
+        "orig_sc":"机场及港珠澳大桥",
         "dest_en":"Tsuen Wan (Allway Gardens)",
         "dest_tc":"荃灣(荃威花園)",
         "dest_sc":"荃湾(荃威花园)",
@@ -117821,9 +117814,9 @@
         "orig_en":"Shek Mun Estate",
         "orig_tc":"碩門邨",
         "orig_sc":"硕门邨",
-        "dest_en":"Airport (Ground Transportation Centre)",
-        "dest_tc":"機場(地面運輸中心)",
-        "dest_sc":"机场(地面运输中心)",
+        "dest_en":"Airport and HZMB Control Point",
+        "dest_tc":"機場及港珠澳大橋",
+        "dest_sc":"机场及港珠澳大桥",
         "co":"KMB",
         "stops":[
             "24F7097D1D913EC5",
@@ -117903,9 +117896,9 @@
         "orig_en":"Shek Mun Estate",
         "orig_tc":"碩門邨",
         "orig_sc":"硕门邨",
-        "dest_en":"Airport (Ground Transportation Centre)",
-        "dest_tc":"機場(地面運輸中心)",
-        "dest_sc":"机场(地面运输中心)",
+        "dest_en":"Airport and HZMB Control Point",
+        "dest_tc":"機場及港珠澳大橋",
+        "dest_sc":"机场及港珠澳大桥",
         "co":"KMB",
         "stops":[
             "24F7097D1D913EC5",
@@ -117973,9 +117966,9 @@
         "route":"A41",
         "bound":"I",
         "service_type":"1",
-        "orig_en":"Airport (Ground Transportation Centre)",
-        "orig_tc":"機場(地面運輸中心)",
-        "orig_sc":"机场(地面运输中心)",
+        "orig_en":"Airport and HZMB Control Point",
+        "orig_tc":"機場及港珠澳大橋",
+        "orig_sc":"机场及港珠澳大桥",
         "dest_en":"Shek Mun Estate",
         "dest_tc":"碩門邨",
         "dest_sc":"硕门邨",
@@ -118071,9 +118064,9 @@
         "route":"A41",
         "bound":"I",
         "service_type":"3",
-        "orig_en":"Airport (Ground Transportation Centre)",
-        "orig_tc":"機場(地面運輸中心)",
-        "orig_sc":"机场(地面运输中心)",
+        "orig_en":"Airport and HZMB Control Point",
+        "orig_tc":"機場及港珠澳大橋",
+        "orig_sc":"机场及港珠澳大桥",
         "dest_en":"Shek Mun Estate",
         "dest_tc":"碩門邨",
         "dest_sc":"硕门邨",
@@ -118152,9 +118145,9 @@
         "orig_en":"Wu Kai Sha Station",
         "orig_tc":"烏溪沙站",
         "orig_sc":"乌溪沙站",
-        "dest_en":"Airport (Ground Transportation Centre)",
-        "dest_tc":"機場(地面運輸中心)",
-        "dest_sc":"机场(地面运输中心)",
+        "dest_en":"Airport and HZMB Control Point",
+        "dest_tc":"機場及港珠澳大橋",
+        "dest_sc":"机场及港珠澳大桥",
         "co":"KMB",
         "stops":[
             "BA72214DFE48AA86",
@@ -118234,9 +118227,9 @@
         "orig_en":"Sai Sha Residences Transport Interchange",
         "orig_tc":"西沙灣交通交匯處",
         "orig_sc":"西沙湾交通交汇处",
-        "dest_en":"Airport (Ground Transportation Centre)",
-        "dest_tc":"機場(地面運輸中心)",
-        "dest_sc":"机场(地面运输中心)",
+        "dest_en":"Airport and HZMB Control Point",
+        "dest_tc":"機場及港珠澳大橋",
+        "dest_sc":"机场及港珠澳大桥",
         "co":"KMB",
         "stops":[
             "74775F172FABD878",
@@ -118315,9 +118308,9 @@
         "route":"A41P",
         "bound":"I",
         "service_type":"1",
-        "orig_en":"Airport (Ground Transportation Centre)",
-        "orig_tc":"機場(地面運輸中心)",
-        "orig_sc":"机场(地面运输中心)",
+        "orig_en":"Airport and HZMB Control Point",
+        "orig_tc":"機場及港珠澳大橋",
+        "orig_sc":"机场及港珠澳大桥",
         "dest_en":"Wu Kai Sha Station",
         "dest_tc":"烏溪沙站",
         "dest_sc":"乌溪沙站",
@@ -118392,9 +118385,9 @@
         "route":"A41P",
         "bound":"I",
         "service_type":"2",
-        "orig_en":"Airport (Ground Transportation Centre)",
-        "orig_tc":"機場(地面運輸中心)",
-        "orig_sc":"机场(地面运输中心)",
+        "orig_en":"Airport and HZMB Control Point",
+        "orig_tc":"機場及港珠澳大橋",
+        "orig_sc":"机场及港珠澳大桥",
         "dest_en":"Wu Kai Sha Station",
         "dest_tc":"烏溪沙站",
         "dest_sc":"乌溪沙站",
@@ -118468,9 +118461,9 @@
         "route":"A41P",
         "bound":"I",
         "service_type":"3",
-        "orig_en":"Airport (Ground Transportation Centre)",
-        "orig_tc":"機場(地面運輸中心)",
-        "orig_sc":"机场(地面运输中心)",
+        "orig_en":"Airport and HZMB Control Point",
+        "orig_tc":"機場及港珠澳大橋",
+        "orig_sc":"机场及港珠澳大桥",
         "dest_en":"Sai Sha Residences Transport Interchange",
         "dest_tc":"西沙灣交通交匯處",
         "dest_sc":"西沙湾交通交汇处",
@@ -118549,9 +118542,9 @@
         "orig_en":"Wong Nai Tau",
         "orig_tc":"黃泥頭",
         "orig_sc":"黄泥头",
-        "dest_en":"Airport (Ground Transportation Centre)",
-        "dest_tc":"機場(地面運輸中心)",
-        "dest_sc":"机场(地面运输中心)",
+        "dest_en":"Airport and HZMB Control Point",
+        "dest_tc":"機場及港珠澳大橋",
+        "dest_sc":"机场及港珠澳大桥",
         "co":"KMB",
         "stops":[
             "9DB1F8ED716CD77E",
@@ -118624,9 +118617,9 @@
         "route":"A42",
         "bound":"I",
         "service_type":"1",
-        "orig_en":"Airport (Ground Transportation Centre)",
-        "orig_tc":"機場(地面運輸中心)",
-        "orig_sc":"机场(地面运输中心)",
+        "orig_en":"Airport and HZMB Control Point",
+        "orig_tc":"機場及港珠澳大橋",
+        "orig_sc":"机场及港珠澳大桥",
         "dest_en":"Wong Nai Tau",
         "dest_tc":"黃泥頭",
         "dest_sc":"黄泥头",
@@ -118711,9 +118704,9 @@
         "orig_en":"Fanling (Luen Wo Hui)",
         "orig_tc":"粉嶺(聯和墟)",
         "orig_sc":"粉岭(联和墟)",
-        "dest_en":"Airport (Ground Transportation Centre)",
-        "dest_tc":"機場(地面運輸中心)",
-        "dest_sc":"机场(地面运输中心)",
+        "dest_en":"Airport and HZMB Control Point",
+        "dest_tc":"機場及港珠澳大橋",
+        "dest_sc":"机场及港珠澳大桥",
         "co":"KMB",
         "stops":[
             "B63202433AD89E92",
@@ -118797,9 +118790,9 @@
         "orig_en":"Fanling (Luen Wo Hui)",
         "orig_tc":"粉嶺(聯和墟)",
         "orig_sc":"粉岭(联和墟)",
-        "dest_en":"Airport (Ground Transportation Centre)",
-        "dest_tc":"機場(地面運輸中心)",
-        "dest_sc":"机场(地面运输中心)",
+        "dest_en":"Airport and HZMB Control Point",
+        "dest_tc":"機場及港珠澳大橋",
+        "dest_sc":"机场及港珠澳大桥",
         "co":"KMB",
         "stops":[
             "B63202433AD89E92",
@@ -118876,9 +118869,9 @@
         "route":"A43",
         "bound":"I",
         "service_type":"1",
-        "orig_en":"Airport (Ground Transportation Centre)",
-        "orig_tc":"機場(地面運輸中心)",
-        "orig_sc":"机场(地面运输中心)",
+        "orig_en":"Airport and HZMB Control Point",
+        "orig_tc":"機場及港珠澳大橋",
+        "orig_sc":"机场及港珠澳大桥",
         "dest_en":"Fanling (Luen Wo Hui)",
         "dest_tc":"粉嶺(聯和墟)",
         "dest_sc":"粉岭(联和墟)",
@@ -118965,9 +118958,9 @@
         "orig_en":"Fanling (Luen Wo Hui)",
         "orig_tc":"粉嶺(聯和墟)",
         "orig_sc":"粉岭(联和墟)",
-        "dest_en":"Airport (Ground Transportation Centre)",
-        "dest_tc":"機場(地面運輸中心)",
-        "dest_sc":"机场(地面运输中心)",
+        "dest_en":"Airport and HZMB Control Point",
+        "dest_tc":"機場及港珠澳大橋",
+        "dest_sc":"机场及港珠澳大桥",
         "co":"KMB",
         "stops":[
             "B63202433AD89E92",
@@ -119036,9 +119029,9 @@
         "orig_en":"Queen's Hill",
         "orig_tc":"皇后山",
         "orig_sc":"皇后山",
-        "dest_en":"Airport (Ground Transportation Centre)",
-        "dest_tc":"機場(地面運輸中心)",
-        "dest_sc":"机场(地面运输中心)",
+        "dest_en":"Airport and HZMB Control Point",
+        "dest_tc":"機場及港珠澳大橋",
+        "dest_sc":"机场及港珠澳大桥",
         "co":"KMB",
         "stops":[
             "58BDEDBF06BF314F",
@@ -119109,9 +119102,9 @@
         "route":"A43P",
         "bound":"I",
         "service_type":"1",
-        "orig_en":"Airport (Ground Transportation Centre)",
-        "orig_tc":"機場(地面運輸中心)",
-        "orig_sc":"机场(地面运输中心)",
+        "orig_en":"Airport and HZMB Control Point",
+        "orig_tc":"機場及港珠澳大橋",
+        "orig_sc":"机场及港珠澳大桥",
         "dest_en":"Fanling (Luen Wo Hui)",
         "dest_tc":"粉嶺(聯和墟)",
         "dest_sc":"粉岭(联和墟)",
@@ -119185,9 +119178,9 @@
         "route":"A43P",
         "bound":"I",
         "service_type":"2",
-        "orig_en":"Airport (Ground Transportation Centre)",
-        "orig_tc":"機場(地面運輸中心)",
-        "orig_sc":"机场(地面运输中心)",
+        "orig_en":"Airport and HZMB Control Point",
+        "orig_tc":"機場及港珠澳大橋",
+        "orig_sc":"机场及港珠澳大桥",
         "dest_en":"Fanling (Luen Wo Hui)",
         "dest_tc":"粉嶺(聯和墟)",
         "dest_sc":"粉岭(联和墟)",
@@ -119263,9 +119256,9 @@
         "route":"A43P",
         "bound":"I",
         "service_type":"3",
-        "orig_en":"Airport (Ground Transportation Centre)",
-        "orig_tc":"機場(地面運輸中心)",
-        "orig_sc":"机场(地面运输中心)",
+        "orig_en":"Airport and HZMB Control Point",
+        "orig_tc":"機場及港珠澳大橋",
+        "orig_sc":"机场及港珠澳大桥",
         "dest_en":"Queen's Hill",
         "dest_tc":"皇后山",
         "dest_sc":"皇后山",
@@ -119348,9 +119341,9 @@
         "orig_en":"Fo Tan (Royal Ascot)",
         "orig_tc":"火炭(駿景園)",
         "orig_sc":"火炭(骏景园)",
-        "dest_en":"Airport (Ground Transportation Centre)",
-        "dest_tc":"機場(地面運輸中心)",
-        "dest_sc":"机场(地面运输中心)",
+        "dest_en":"Airport and HZMB Control Point",
+        "dest_tc":"機場及港珠澳大橋",
+        "dest_sc":"机场及港珠澳大桥",
         "co":"KMB",
         "stops":[
             "666187E9CF307E3D",
@@ -119421,9 +119414,9 @@
         "route":"A46",
         "bound":"I",
         "service_type":"1",
-        "orig_en":"Airport (Ground Transportation Centre)",
-        "orig_tc":"機場(地面運輸中心)",
-        "orig_sc":"机场(地面运输中心)",
+        "orig_en":"Airport and HZMB Control Point",
+        "orig_tc":"機場及港珠澳大橋",
+        "orig_sc":"机场及港珠澳大桥",
         "dest_en":"Fo Tan (Royal Ascot)",
         "dest_tc":"火炭(駿景園)",
         "dest_sc":"火炭(骏景园)",
@@ -119510,9 +119503,9 @@
         "orig_en":"Tai Po (Tai Wo)",
         "orig_tc":"大埔(太和)",
         "orig_sc":"大埔(太和)",
-        "dest_en":"Airport (Ground Transportation Centre)",
-        "dest_tc":"機場(地面運輸中心)",
-        "dest_sc":"机场(地面运输中心)",
+        "dest_en":"Airport and HZMB Control Point",
+        "dest_tc":"機場及港珠澳大橋",
+        "dest_sc":"机场及港珠澳大桥",
         "co":"KMB",
         "stops":[
             "5B5C877D02DF4C31",
@@ -119580,9 +119573,9 @@
         "orig_en":"Tai Po (Tai Wo)",
         "orig_tc":"大埔(太和)",
         "orig_sc":"大埔(太和)",
-        "dest_en":"Airport (Ground Transportation Centre)",
-        "dest_tc":"機場(地面運輸中心)",
-        "dest_sc":"机场(地面运输中心)",
+        "dest_en":"Airport and HZMB Control Point",
+        "dest_tc":"機場及港珠澳大橋",
+        "dest_sc":"机场及港珠澳大桥",
         "co":"KMB",
         "stops":[
             "5B5C877D02DF4C31",
@@ -119656,9 +119649,9 @@
         "orig_en":"Tai Po (Tai Wo)",
         "orig_tc":"大埔(太和)",
         "orig_sc":"大埔(太和)",
-        "dest_en":"Airport (Ground Transportation Centre)",
-        "dest_tc":"機場(地面運輸中心)",
-        "dest_sc":"机场(地面运输中心)",
+        "dest_en":"Airport and HZMB Control Point",
+        "dest_tc":"機場及港珠澳大橋",
+        "dest_sc":"机场及港珠澳大桥",
         "co":"KMB",
         "stops":[
             "5B5C877D02DF4C31",
@@ -119730,9 +119723,9 @@
         "route":"A47X",
         "bound":"I",
         "service_type":"1",
-        "orig_en":"Airport (Ground Transportation Centre)",
-        "orig_tc":"機場(地面運輸中心)",
-        "orig_sc":"机场(地面运输中心)",
+        "orig_en":"Airport and HZMB Control Point",
+        "orig_tc":"機場及港珠澳大橋",
+        "orig_sc":"机场及港珠澳大桥",
         "dest_en":"Tai Po (Tai Wo)",
         "dest_tc":"大埔(太和)",
         "dest_sc":"大埔(太和)",
@@ -119793,9 +119786,9 @@
         "route":"A47X",
         "bound":"I",
         "service_type":"2",
-        "orig_en":"Airport (Ground Transportation Centre)",
-        "orig_tc":"機場(地面運輸中心)",
-        "orig_sc":"机场(地面运输中心)",
+        "orig_en":"Airport and HZMB Control Point",
+        "orig_tc":"機場及港珠澳大橋",
+        "orig_sc":"机场及港珠澳大桥",
         "dest_en":"Tai Po (Tai Wo)",
         "dest_tc":"大埔(太和)",
         "dest_sc":"大埔(太和)",
@@ -119869,9 +119862,9 @@
         "route":"A47X",
         "bound":"I",
         "service_type":"3",
-        "orig_en":"Airport (Ground Transportation Centre)",
-        "orig_tc":"機場(地面運輸中心)",
-        "orig_sc":"机场(地面运输中心)",
+        "orig_en":"Airport and HZMB Control Point",
+        "orig_tc":"機場及港珠澳大橋",
+        "orig_sc":"机场及港珠澳大桥",
         "dest_en":"Tai Po (Tai Wo)",
         "dest_tc":"大埔(太和)",
         "dest_sc":"大埔(太和)",
@@ -119946,9 +119939,9 @@
         "route":"A47X",
         "bound":"I",
         "service_type":"4",
-        "orig_en":"Airport (Ground Transportation Centre)",
-        "orig_tc":"機場(地面運輸中心)",
-        "orig_sc":"机场(地面运输中心)",
+        "orig_en":"Airport and HZMB Control Point",
+        "orig_tc":"機場及港珠澳大橋",
+        "orig_sc":"机场及港珠澳大桥",
         "dest_en":"Tai Po (Tai Wo)",
         "dest_tc":"大埔(太和)",
         "dest_sc":"大埔(太和)",
@@ -127430,6 +127423,50 @@
         ]
     },
     {
+        "route":"N243",
+        "bound":"O",
+        "service_type":"1",
+        "orig_en":"Tsing Yi Station",
+        "orig_tc":"青衣站",
+        "orig_sc":"青衣站",
+        "dest_en":"Cheung Ching (Circular)",
+        "dest_tc":"長青(循環線)",
+        "dest_sc":"长青(循环线)",
+        "co":"KMB",
+        "stops":[
+            "A7FCAD9C2AF7F468",
+            "AFC36FC71B4E124E",
+            "A2BE47AFF20CD4F6",
+            "CC6B75E6D60B4C57",
+            "79842A7E2FC0844F",
+            "4E870B220826BEE0",
+            "5AD2A4D21C226335",
+            "A454170B2B59B587",
+            "D6E7412666B1175B",
+            "AB87BD2749FFEACA",
+            "43398296F1D1BD48",
+            "65D1B50CC2E45985",
+            "67F3E54FF145BA65",
+            "F93448A5F1168FB1",
+            "DFB7FD5832A4BA4E",
+            "0F60AAE48C3B22EE",
+            "1A37A52F97A04C81",
+            "5B5107DB7CE969DE",
+            "333E9F98EEB84849",
+            "B085DDE8E381E370",
+            "59B81980AC8F7878",
+            "143D7489C808BD46",
+            "F4FC91D18962C4D0",
+            "624D05A1E7A5A045",
+            "A7FCAD9C2AF7F468"
+        ],
+        "fullFare":"",
+        "journeyTime":"",
+        "gtfsRouteKey":[],
+        "freq":[],
+        "sectionFare":[]
+    },
+    {
         "route":"N252",
         "bound":"O",
         "service_type":"1",
@@ -128037,6 +128074,43 @@
                 }
             ]
         ]
+    },
+    {
+        "route":"N272",
+        "bound":"O",
+        "service_type":"1",
+        "orig_en":"University Station",
+        "orig_tc":"大學站",
+        "orig_sc":"大学站",
+        "dest_en":"Pak Shek Kok (Circular)",
+        "dest_tc":"白石角(循環線)",
+        "dest_sc":"白石角(循环线)",
+        "co":"KMB",
+        "stops":[
+            "9F542D4B6CF41651",
+            "739A5DDE0CF1970C",
+            "9E95343C77BB85E2",
+            "2D1A8946EF054FC9",
+            "DADEC4FDAD7C58B3",
+            "E8F5E085BAEFE100",
+            "3313B37BF82AFF18",
+            "F8F0E91589F099CD",
+            "5747450359C7907C",
+            "D31420E8C08168FC",
+            "3F24CFF9046300D9",
+            "3A7AC3A5F9530786",
+            "39E7051B17D302DA",
+            "1C6EAAF5F48167F9",
+            "1D1571E9D1588FBE",
+            "64101F297D3C1C55",
+            "5B39CC28607910E4",
+            "9F542D4B6CF41651"
+        ],
+        "fullFare":"",
+        "journeyTime":"",
+        "gtfsRouteKey":[],
+        "freq":[],
+        "sectionFare":[]
     },
     {
         "route":"N281",
@@ -130353,6 +130427,46 @@
                 }
             ]
         ]
+    },
+    {
+        "route":"N43",
+        "bound":"O",
+        "service_type":"1",
+        "orig_en":"Tsuen Wan Station",
+        "orig_tc":"荃灣站",
+        "orig_sc":"荃湾站",
+        "dest_en":"Tsing Yi (Cheung Wang Estate)",
+        "dest_tc":"青衣(長宏邨)",
+        "dest_sc":"青衣(长宏邨)",
+        "co":"KMB",
+        "stops":[
+            "520D0D5DB7FAB41C",
+            "92A8281D80524F78",
+            "CDEB07C7C0841D5B",
+            "F9F75324B8F1D7E3",
+            "FE90421D0B82E691",
+            "F9F4E00007242BED",
+            "4E870B220826BEE0",
+            "5AD2A4D21C226335",
+            "A454170B2B59B587",
+            "D6E7412666B1175B",
+            "21A1859E80CD542A",
+            "6DF1AF2871D4B7D9",
+            "5B5107DB7CE969DE",
+            "333E9F98EEB84849",
+            "196A1E44C305C174",
+            "BDE0F1679E1C8ABF",
+            "13458794A52910B0",
+            "3F13933D0157CFCF",
+            "A2BE47AFF20CD4F6",
+            "CC6B75E6D60B4C57",
+            "79842A7E2FC0844F"
+        ],
+        "fullFare":"",
+        "journeyTime":"",
+        "gtfsRouteKey":[],
+        "freq":[],
+        "sectionFare":[]
     },
     {
         "route":"N619",
@@ -134027,7 +134141,7 @@
             "D74B67D55C63895F"
         ],
         "fullFare":"21.1",
-        "journeyTime":"44",
+        "journeyTime":"43",
         "gtfsRouteKey":[
             [
                 "LWB",
@@ -134038,10 +134152,10 @@
         "freq":[
             {
                 "257":[
-                    "2130"
+                    "2200"
                 ],
                 "258":[
-                    "2130"
+                    "2200"
                 ],
                 "260":[
                     "2130"
@@ -134050,15 +134164,15 @@
                     "2130"
                 ],
                 "272":[
-                    "2130"
+                    "2200"
                 ],
                 "288":[
                     "1900",
-                    "2230"
+                    "2200"
                 ],
                 "448":[
                     "1900",
-                    "2230"
+                    "2200"
                 ]
             }
         ],
@@ -134173,7 +134287,7 @@
             "FE235D7DCABCA944"
         ],
         "fullFare":"21.1",
-        "journeyTime":"44",
+        "journeyTime":"43",
         "gtfsRouteKey":[
             [
                 "LWB",
@@ -134320,10 +134434,10 @@
         "freq":[
             {
                 "257":[
-                    "2130"
+                    "2200"
                 ],
                 "258":[
-                    "2130"
+                    "2200"
                 ],
                 "260":[
                     "2130"
@@ -134332,13 +134446,13 @@
                     "2130"
                 ],
                 "272":[
-                    "2130"
+                    "2200"
                 ],
                 "288":[
-                    "2230"
+                    "2200"
                 ],
                 "448":[
-                    "2230"
+                    "2200"
                 ]
             }
         ],
