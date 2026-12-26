@@ -26174,26 +26174,25 @@
             "5BEC0CCDD7EE4A8C",
             "70CD99F4D487740A",
             "992F89F2265F8D8D",
-            "B568727F49CD11A3",
+            "A21BEB6F4E6D43E6",
+            "1E71CBFE8560B0EF",
+            "29ED2073D6C52B5A",
+            "F90ED764C7A95649",
             "190F209646059000",
             "F053C0080D5D5B62",
             "076E1E9D5874C41D",
             "7B4FD0F182DCC294",
-            "F9F4E00007242BED",
-            "CA1C0FB0345F9675",
-            "A2BE47AFF20CD4F6",
-            "CC6B75E6D60B4C57",
-            "79842A7E2FC0844F",
-            "4E870B220826BEE0",
-            "5AD2A4D21C226335",
-            "A454170B2B59B587",
-            "5BDACC01F1655F27",
-            "7E97DE06FCADF324",
-            "43398296F1D1BD48",
-            "65D1B50CC2E45985",
-            "67F3E54FF145BA65",
-            "F93448A5F1168FB1",
-            "DFB7FD5832A4BA4E"
+            "6DF1AF2871D4B7D9",
+            "5B5107DB7CE969DE",
+            "2FAF68030407DC8F",
+            "196A1E44C305C174",
+            "BDE0F1679E1C8ABF",
+            "13458794A52910B0",
+            "67DFAB691BECE339",
+            "6D016EBFA090D535",
+            "04D3244DD2B38746",
+            "59B81980AC8F7878",
+            "C5074D083891BB43"
         ],
         "fullFare":"",
         "journeyTime":"",
@@ -43195,7 +43194,8 @@
             "F19EA5A24A38C94C",
             "82949C393C421088",
             "55E8DA01E30C4C44",
-            "A5CCD492A487E458",
+            "990E5EA9ABBE439D",
+            "1E2DFBC0B93C9D2A",
             "D876A83244ECB838"
         ],
         "fullFare":"4.9",
@@ -43641,9 +43641,9 @@
         "orig_en":"Fung Wong Leng Estate",
         "orig_tc":"鳳凰嶺邨",
         "orig_sc":"凤凰岭邨",
-        "dest_en":"Sheung Shui (Tai Ping)",
-        "dest_tc":"上水(太平)",
-        "dest_sc":"上水(太平)",
+        "dest_en":"Kwu Tung North",
+        "dest_tc":"古洞北",
+        "dest_sc":"古洞北",
         "co":"KMB",
         "stops":[
             "A278B33099733DB5",
@@ -43660,63 +43660,33 @@
             "ADB9356BBF06F7C7",
             "8E3F5AE0A97053F9",
             "FF50570BA54BCA0B",
-            "E86A26B1A389C290"
+            "CF94083CB24CF4E5",
+            "2D02F33C17E779B9",
+            "55E8DA01E30C4C44",
+            "6BD4CDD2F4FAC10B"
         ],
-        "fullFare":"5.8",
-        "journeyTime":"34",
-        "gtfsRouteKey":[
-            [
-                "KMB",
-                "1000704",
-                "1"
-            ]
-        ],
-        "freq":[
-            {
-                "511":[
-                    "06:00:00|20:00:00|1800"
-                ]
-            }
-        ],
-        "sectionFare":[
-            [
-                {
-                    "range":[
-                        1,
-                        15
-                    ],
-                    "price":5.8
-                },
-                {
-                    "range":[
-                        1,
-                        3
-                    ],
-                    "price":4.6
-                },
-                {
-                    "range":[
-                        1,
-                        5
-                    ],
-                    "price":5.1
-                }
-            ]
-        ]
+        "fullFare":"",
+        "journeyTime":"",
+        "gtfsRouteKey":[],
+        "freq":[],
+        "sectionFare":[]
     },
     {
         "route":"77",
         "bound":"I",
         "service_type":"1",
-        "orig_en":"Sheung Shui (Tai Ping)",
-        "orig_tc":"上水(太平)",
-        "orig_sc":"上水(太平)",
+        "orig_en":"Kwu Tung North",
+        "orig_tc":"古洞北",
+        "orig_sc":"古洞北",
         "dest_en":"Fung Wong Leng Estate",
         "dest_tc":"鳳凰嶺邨",
         "dest_sc":"凤凰岭邨",
         "co":"KMB",
         "stops":[
-            "D97A36CE8D65B198",
+            "6BD4CDD2F4FAC10B",
+            "1E2DFBC0B93C9D2A",
+            "807FF45E7E451237",
+            "1BA6858FEF337645",
             "396DD38F2E41E117",
             "98EBAB9468C80DD2",
             "CA1317F5A0B8A8B2",
@@ -43731,47 +43701,11 @@
             "6C2DBC45160AA4BF",
             "A278B33099733DB5"
         ],
-        "fullFare":"5.8",
-        "journeyTime":"34",
-        "gtfsRouteKey":[
-            [
-                "KMB",
-                "1000704",
-                "2"
-            ]
-        ],
-        "freq":[
-            {
-                "511":[
-                    "06:50:00|20:50:00|1800"
-                ]
-            }
-        ],
-        "sectionFare":[
-            [
-                {
-                    "range":[
-                        1,
-                        14
-                    ],
-                    "price":5.8
-                },
-                {
-                    "range":[
-                        10,
-                        14
-                    ],
-                    "price":5.1
-                },
-                {
-                    "range":[
-                        12,
-                        14
-                    ],
-                    "price":4.6
-                }
-            ]
-        ]
+        "fullFare":"",
+        "journeyTime":"",
+        "gtfsRouteKey":[],
+        "freq":[],
+        "sectionFare":[]
     },
     {
         "route":"77K",
